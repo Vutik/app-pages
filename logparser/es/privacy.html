@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad de LogParserAI</title>
+<style>
+:root { color-scheme: light dark; }
+body { font: 16px/1.55 -apple-system, BlinkMacSystemFont, sans-serif; max-width: 42rem; margin: 0 auto; padding: 1.5rem; }
+h1 { font-size: 1.6rem; } h2 { font-size: 1.2rem; margin-top: 2rem; } h3 { font-size: 1rem; }
+nav { font-size: .9rem; }
+</style>
+</head>
+<body>
+<nav><a href="../privacy.html">English</a> · <a href="../zh-Hans/privacy.html">简体中文</a> · <strong>Español</strong> · <a href="../de/privacy.html">Deutsch</a> · <a href="../ja/privacy.html">日本語</a></nav>
+<h1>Política de privacidad de LogParserAI</h1>
+<p><strong>Última actualización: 24 de diciembre de 2026</strong></p>
+<h2>Resumen</h2>
+<p>LogParserAI es una aplicación para macOS que ayuda a desarrolladores y administradores de sistemas a analizar archivos de registro con funciones avanzadas de análisis sintáctico y análisis con IA. Nos comprometemos a proteger tu privacidad y a explicar con transparencia cómo funciona la app.</p>
+<h2>Recopilación y uso de datos</h2>
+<h3>Tratamiento local</h3>
+<ul>
+<li><strong>Archivos de registro</strong>: LogParserAI los procesa localmente en tu Mac. Tus archivos no se envían a nuestros servidores.</li>
+<li><strong>Ajustes de la app</strong>: tus preferencias se guardan localmente en UserDefaults de macOS.</li>
+<li><strong>Archivos recientes</strong>: la app mantiene, para tu comodidad, una lista local de los archivos abiertos recientemente.</li>
+</ul>
+<h3>Funciones de IA</h3>
+<ul>
+<li><strong>Análisis con IA</strong>: cuando usas el análisis de registros con IA, las entradas del registro y tu pregunta se envían desde tu Mac a un servicio de IA que hayas conectado (Groq, Google Gemini, Cerebras, Mistral, OpenRouter, OpenAI, Anthropic o tu propio servidor), solo después de que lo permitas para ese servicio. Puedes conectar varios: si uno alcanza su límite o falla, la misma petición pasa al siguiente que hayas permitido. Puedes retirar un permiso en los ajustes de IA.</li>
+<li><strong>Qué se envía</strong>: las entradas que has seleccionado. Si no hay ninguna seleccionada, «Consultar IA» toma como máximo las 1.000 entradas más recientes de la página mostrada; la ventana indica entonces cuántas entradas son y qué servicio las recibe, o que no salen de tu Mac, y no se envía nada hasta que pulses un botón en ella. Si el texto es demasiado grande para el servicio, solo se envía una parte. «Sugerir regex» envía solo unas líneas de ejemplo.</li>
+<li><strong>Modelos en tu Mac</strong>: el modelo de Apple en el dispositivo (si está disponible), Ollama y LM Studio no necesitan clave; la app envía el texto solo a tu propio Mac. Los modelos en la nube de Ollama quedan excluidos. Con LM Link activado, LM Studio puede ejecutar un modelo en otro de tus dispositivos y la app no puede saberlo; lo mismo ocurre con un servidor o túnel que hayas configurado para reenviar peticiones. Una dirección «Otro (compatible con OpenAI)» se trata como un servicio en la nube aunque apunte a tu Mac.</li>
+<li><strong>Mantener los registros en este Mac</strong>: con esta opción solo se consulta a esos modelos y ningún servicio en la nube recibe texto de registros, ni siquiera cuando fallan. Cada respuesta indica dónde se procesó.</li>
+<li><strong>Claves de API</strong>: las claves de los servicios de IA se guardan de forma segura en tu llavero local.</li>
+<li><strong>Control del usuario</strong>: las funciones de IA son opcionales y solo se activan con una acción explícita tuya.</li>
+</ul>
+<h3>Compras</h3>
+<ul>
+<li>La versión completa se compra en el App Store. Apple gestiona el pago; el desarrollador no recibe datos de pago. La app pregunta a StoreKit el precio y si has comprado el producto.</li>
+</ul>
+<h3>Uso de la red</h3>
+<ul>
+<li><strong>Servicios de IA</strong>: el texto de los registros solo se envía cuando usas activamente el análisis con IA. Al abrir los ajustes de IA o el paso de IA del asistente, la app pregunta a tu propio Mac si Ollama o LM Studio están en marcha.</li>
+<li><strong>Sin analíticas</strong>: no recogemos estadísticas de uso ni telemetría.</li>
+<li><strong>Sin actualizaciones automáticas</strong>: la app no busca actualizaciones por su cuenta ni envía datos a nuestros servidores.</li>
+</ul>
+<h2>Almacenamiento de datos</h2>
+<h3>Almacenamiento local</h3>
+<ul>
+<li>Todos los datos de la app se guardan localmente en tu Mac</li>
+<li>Los archivos de registro permanecen en tu sistema y no se suben a ningún sitio</li>
+<li>Las preferencias se guardan en las ubicaciones estándar de macOS</li>
+</ul>
+<h3>Servicios de terceros</h3>
+<p>Al usar las funciones de IA, los datos pueden ser tratados por:</p>
+<ul>
+<li>OpenAI (si lo configuras)</li>
+<li>Anthropic (si lo configuras)</li>
+<li>Google Gemini (si lo configuras)</li>
+<li>Otros proveedores de IA que configures</li>
+</ul>
+<p>Consulta las políticas de privacidad de estos servicios si decides usar las funciones de IA.</p>
+<h2>Seguridad de los datos</h2>
+<ul>
+<li><strong>Sandbox</strong>: LogParserAI se ejecuta en un entorno aislado de macOS para mayor seguridad</li>
+<li><strong>Acceso a archivos</strong>: la app solo accede a los archivos que abres expresamente</li>
+<li><strong>Llavero</strong>: los datos sensibles, como las claves de API, se guardan en el llavero seguro de macOS</li>
+<li><strong>Sin transmisión</strong>: tus archivos de registro nunca se transmiten sin una acción explícita tuya</li>
+</ul>
+<h2>Tus derechos</h2>
+<ul>
+<li><strong>Control de los datos</strong>: tienes el control total de tus datos</li>
+<li><strong>Renuncia a la IA</strong>: las funciones de IA son totalmente opcionales</li>
+<li><strong>Eliminación</strong>: «Restablecer todos los ajustes», en el menú Ajustes, borra los ajustes de la app y tus claves de API; «Quitar clave…», en los ajustes de IA, borra la clave de un servicio. Eliminar la app no borra las claves del llavero: quítalas antes. El desarrollador no tiene ningún dato tuyo; lo que envías a un servicio de IA se conserva y se borra según la política de ese servicio.</li>
+<li><strong>Control de acceso</strong>: tú decides a qué archivos y carpetas puede acceder la app</li>
+</ul>
+<h2>Proveedores de IA de terceros</h2>
+<p>Si usas el análisis con IA, tus datos pueden ser tratados por proveedores externos. Te recomendamos leer sus políticas de privacidad:</p>
+<ul>
+<li><a href="https://openai.com/privacy/">Política de privacidad de OpenAI</a></li>
+<li><a href="https://www.anthropic.com/privacy">Política de privacidad de Anthropic</a></li>
+<li><a href="https://policies.google.com/privacy">Política de privacidad de Google</a></li>
+</ul>
+<h2>Cambios en esta política</h2>
+<p>Podemos actualizar esta política de privacidad de vez en cuando. Los cambios se reflejarán en la aplicación.</p>
+<h2>Contacto</h2>
+<p>Si tienes preguntas sobre esta política, escríbenos:</p>
+<ul>
+<li>Correo: <a href="mailto:dlubinskii@gmail.com">dlubinskii@gmail.com</a></li>
+</ul>
+<p><em>Esta política es válida desde la fecha indicada arriba y se aplica a todos los usuarios de LogParserAI.</em></p>
+</body>
+</html>

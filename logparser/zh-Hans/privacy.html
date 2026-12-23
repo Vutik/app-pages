@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LogParserAI 隐私政策</title>
+<style>
+:root { color-scheme: light dark; }
+body { font: 16px/1.55 -apple-system, BlinkMacSystemFont, sans-serif; max-width: 42rem; margin: 0 auto; padding: 1.5rem; }
+h1 { font-size: 1.6rem; } h2 { font-size: 1.2rem; margin-top: 2rem; } h3 { font-size: 1rem; }
+nav { font-size: .9rem; }
+</style>
+</head>
+<body>
+<nav><a href="../privacy.html">English</a> · <strong>简体中文</strong> · <a href="../es/privacy.html">Español</a> · <a href="../de/privacy.html">Deutsch</a> · <a href="../ja/privacy.html">日本語</a></nav>
+<h1>LogParserAI 隐私政策</h1>
+<p><strong>最后更新：2026 年 12 月 24 日</strong></p>
+<h2>概述</h2>
+<p>LogParserAI 是一款 macOS 应用，帮助开发者和系统管理员通过高级解析功能和 AI 分析来查看日志文件。我们重视你的隐私，并如实说明本应用的工作方式。</p>
+<h2>数据的收集与使用</h2>
+<h3>本地处理</h3>
+<ul>
+<li><strong>日志文件</strong>：LogParserAI 在你的 Mac 上本地处理日志文件，不会把它们传到我们的服务器。</li>
+<li><strong>应用设置</strong>：偏好设置保存在本机的 macOS UserDefaults 中。</li>
+<li><strong>最近打开的文件</strong>：为方便使用，应用在本地保存最近打开文件的列表。</li>
+</ul>
+<h3>AI 功能</h3>
+<ul>
+<li><strong>AI 分析</strong>：使用 AI 日志分析时，日志记录和你的问题会从你的 Mac 发送到你已连接的 AI 服务（Groq、Google Gemini、Cerebras、Mistral、OpenRouter、OpenAI、Anthropic 或你自己的服务器），且仅在你为该服务授权之后。你可以连接多个服务：当某个服务达到上限或出错时，同一请求会发给下一个你已授权的服务。你可以在 AI 设置中撤销授权。</li>
+<li><strong>发送哪些内容</strong>：你选中的记录。如果没有选中任何记录，“问 AI”最多取当前页最新的 1,000 条记录；此时窗口会显示有多少条记录以及发给哪个服务（或只留在你的 Mac 上），在你点按该窗口中的按钮之前不会发送任何内容。如果文本超出服务的容量，只发送其中一部分。“建议正则表达式”只发送几行示例。</li>
+<li><strong>Mac 上的模型</strong>：Apple 设备端模型（如可用）、Ollama 和 LM Studio 无需密钥，应用只把文本发给你自己的 Mac。Ollama 的云端模型不会被使用。开启 LM Link 后，LM Studio 可能在你的其他设备上运行模型，而应用无法察觉；你自行搭建的转发服务器或隧道也是如此。“其他（兼容 OpenAI）”地址即使指向本机，也按云服务处理。</li>
+<li><strong>日志只留在本机</strong>：开启此选项后只询问这些模型，任何云服务都收不到日志文本，即使本地模型出错也一样。每条回答都会注明在哪里处理。</li>
+<li><strong>API 密钥</strong>：AI 服务的 API 密钥安全地保存在本机钥匙串中。</li>
+<li><strong>由你控制</strong>：AI 功能是可选的，只有你主动操作时才会启用。</li>
+</ul>
+<h3>购买</h3>
+<ul>
+<li>完整版通过 App Store 购买。付款由 Apple 处理，开发者收不到任何支付信息。应用向 StoreKit 查询价格以及你是否已购买。</li>
+</ul>
+<h3>网络使用</h3>
+<ul>
+<li><strong>AI 服务</strong>：只有当你主动使用 AI 分析功能时才发送日志文本。打开 AI 设置或向导中的 AI 步骤时，应用会向你的 Mac 查询 Ollama 或 LM Studio 是否在运行。</li>
+<li><strong>无分析统计</strong>：我们不收集使用统计或遥测数据。</li>
+<li><strong>无自动更新</strong>：应用不会自行检查更新，也不会向我们的服务器发送数据。</li>
+</ul>
+<h2>数据存储</h2>
+<h3>本地存储</h3>
+<ul>
+<li>应用的所有数据都保存在你的 Mac 上</li>
+<li>日志文件留在你的系统中，不会上传到任何地方</li>
+<li>偏好设置保存在 macOS 的标准位置</li>
+</ul>
+<h3>第三方服务</h3>
+<p>使用 AI 功能时，数据可能由以下各方处理：</p>
+<ul>
+<li>OpenAI（如已配置）</li>
+<li>Anthropic（如已配置）</li>
+<li>Google Gemini（如已配置）</li>
+<li>你配置的其他 AI 提供商</li>
+</ul>
+<p>如果使用 AI 功能，请查阅这些服务的隐私政策。</p>
+<h2>数据安全</h2>
+<ul>
+<li><strong>沙盒</strong>：LogParserAI 在 macOS 沙盒中运行，更加安全</li>
+<li><strong>文件访问</strong>：应用只访问你明确打开的文件</li>
+<li><strong>钥匙串</strong>：API 密钥等敏感数据保存在安全的 macOS 钥匙串中</li>
+<li><strong>不擅自传输</strong>：没有你的明确操作，日志文件绝不会被传输</li>
+</ul>
+<h2>你的权利</h2>
+<ul>
+<li><strong>数据控制</strong>：你对自己的数据拥有完全控制权</li>
+<li><strong>可不使用 AI</strong>：AI 功能完全可选</li>
+<li><strong>数据删除</strong>：“设置”菜单中的“重置所有设置”会删除应用设置和你的 API 密钥；AI 设置中的“移除密钥…”删除单个服务的密钥。删除应用不会从钥匙串中删除密钥，请先移除。开发者不持有你的任何数据；你发送给 AI 服务的内容按该服务的政策保存和删除。</li>
+<li><strong>访问控制</strong>：应用能访问哪些文件和文件夹由你决定</li>
+</ul>
+<h2>第三方 AI 服务提供商</h2>
+<p>如果使用 AI 分析功能，你的数据可能由第三方提供商处理。建议阅读它们的隐私政策：</p>
+<ul>
+<li><a href="https://openai.com/privacy/">OpenAI 隐私政策</a></li>
+<li><a href="https://www.anthropic.com/privacy">Anthropic 隐私政策</a></li>
+<li><a href="https://policies.google.com/privacy">Google 隐私政策</a></li>
+</ul>
+<h2>政策变更</h2>
+<p>我们可能不时更新本隐私政策，变更内容会体现在应用中。</p>
+<h2>联系方式</h2>
+<p>如对本隐私政策有疑问，请联系我们：</p>
+<ul>
+<li>邮箱：<a href="mailto:dlubinskii@gmail.com">dlubinskii@gmail.com</a></li>
+</ul>
+<p><em>本隐私政策自上述日期起生效，适用于 LogParserAI 的所有用户。</em></p>
+</body>
+</html>

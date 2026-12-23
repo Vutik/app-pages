@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LogParserAI プライバシーポリシー</title>
+<style>
+:root { color-scheme: light dark; }
+body { font: 16px/1.55 -apple-system, BlinkMacSystemFont, sans-serif; max-width: 42rem; margin: 0 auto; padding: 1.5rem; }
+h1 { font-size: 1.6rem; } h2 { font-size: 1.2rem; margin-top: 2rem; } h3 { font-size: 1rem; }
+nav { font-size: .9rem; }
+</style>
+</head>
+<body>
+<nav><a href="../privacy.html">English</a> · <a href="../zh-Hans/privacy.html">简体中文</a> · <a href="../es/privacy.html">Español</a> · <a href="../de/privacy.html">Deutsch</a> · <strong>日本語</strong></nav>
+<h1>LogParserAI プライバシーポリシー</h1>
+<p><strong>最終更新日：2026年12月24日</strong></p>
+<h2>概要</h2>
+<p>LogParserAIは、高度な解析機能とAI分析でログファイルを調べる、開発者とシステム管理者向けのmacOSアプリです。お客様のプライバシーを守り、アプリの動作を明確にお伝えします。</p>
+<h2>データの収集と利用</h2>
+<h3>ローカルでの処理</h3>
+<ul>
+<li><strong>ログファイル</strong>：LogParserAIはログファイルをお使いのMac上で処理します。ログファイルが当社のサーバに送信されることはありません。</li>
+<li><strong>アプリの設定</strong>：設定はmacOSのUserDefaultsにローカル保存されます。</li>
+<li><strong>最近使ったファイル</strong>：利便性のため、最近開いたファイルの一覧をローカルに保存します。</li>
+</ul>
+<h3>AI機能</h3>
+<ul>
+<li><strong>AI分析</strong>：AIによるログ分析を使うと、ログのレコードと質問が、お使いのMacから接続済みのAIサービス（Groq、Google Gemini、Cerebras、Mistral、OpenRouter、OpenAI、Anthropic、またはご自身のサーバ）へ送信されます。送信は、そのサービスに対して許可した後にのみ行われます。複数のサービスを接続でき、あるサービスが上限に達したか失敗した場合は、許可済みの次のサービスに同じリクエストが送られます。許可はAI設定で取り消せます。</li>
+<li><strong>送信される内容</strong>：選択したレコードです。何も選択していない場合、「AIに質問」は表示中のページの最新レコードを最大1,000件使います。このときウインドウには、レコード数と送信先のサービス（またはMacから出ないこと）が表示され、そのウインドウのボタンをクリックするまで何も送信されません。サービスに対してテキストが大きすぎる場合は、一部のみを送信します。「正規表現を提案」はサンプル行を数行だけ送ります。</li>
+<li><strong>Mac上のモデル</strong>：Appleのオンデバイスモデル（利用可能な場合）、Ollama、LM Studioはキー不要で、テキストはお使いのMacにのみ送られます。Ollamaのクラウドモデルは使いません。LM Linkがオンの場合、LM Studioが別のデバイスでモデルを実行することがあり、アプリはそれを判別できません。転送用に設定したサーバやトンネルも同様です。「その他（OpenAI互換）」のアドレスは、このMacを指していてもクラウドサービスとして扱います。</li>
+<li><strong>ログをこのMacに留める</strong>：このオプションでは上記のモデルだけに問い合わせ、失敗した場合でもクラウドサービスはログのテキストを受け取りません。各回答には処理された場所が示されます。</li>
+<li><strong>APIキー</strong>：AIサービスのAPIキーは、ローカルのキーチェーンに安全に保存されます。</li>
+<li><strong>ユーザによる管理</strong>：AI機能は任意で、明示的な操作をしたときだけ有効になります。</li>
+</ul>
+<h3>購入</h3>
+<ul>
+<li>フルバージョンはApp Storeで購入します。支払いはAppleが処理し、開発者は支払い情報を受け取りません。アプリは価格と購入の有無をStoreKitに問い合わせます。</li>
+</ul>
+<h3>ネットワークの利用</h3>
+<ul>
+<li><strong>AIサービス</strong>：ログのテキストは、AI分析を実際に使うときにのみ送信されます。AI設定またはウィザードのAI手順を開くと、OllamaやLM Studioが起動しているかをお使いのMacに確認します。</li>
+<li><strong>解析データなし</strong>：利用状況やテレメトリは収集しません。</li>
+<li><strong>自動アップデートなし</strong>：アプリが自らアップデートを確認したり、当社のサーバにデータを送ったりすることはありません。</li>
+</ul>
+<h2>データの保存</h2>
+<h3>ローカル保存</h3>
+<ul>
+<li>アプリのすべてのデータはお使いのMacに保存されます</li>
+<li>ログファイルはお使いのシステムに残り、どこにもアップロードされません</li>
+<li>設定はmacOSの標準の場所に保存されます</li>
+</ul>
+<h3>第三者サービス</h3>
+<p>AI機能を使う場合、データは次の事業者で処理されることがあります。</p>
+<ul>
+<li>OpenAI（設定した場合）</li>
+<li>Anthropic（設定した場合）</li>
+<li>Google Gemini（設定した場合）</li>
+<li>その他、設定したAIプロバイダ</li>
+</ul>
+<p>AI機能を利用する場合は、各サービスのプライバシーポリシーをご確認ください。</p>
+<h2>データの安全性</h2>
+<ul>
+<li><strong>サンドボックス</strong>：LogParserAIは安全性を高めるためmacOSのサンドボックス内で動作します</li>
+<li><strong>ファイルアクセス</strong>：アプリは、明示的に開いたファイルにのみアクセスします</li>
+<li><strong>キーチェーン</strong>：APIキーなどの機密データは、安全なmacOSキーチェーンに保存されます</li>
+<li><strong>無断送信なし</strong>：明示的な操作なしにログファイルが送信されることはありません</li>
+</ul>
+<h2>お客様の権利</h2>
+<ul>
+<li><strong>データの管理</strong>：データはお客様が完全に管理できます</li>
+<li><strong>AIの不使用</strong>：AI機能は完全に任意です</li>
+<li><strong>データの削除</strong>：「設定」メニューの「すべての設定をリセット」で、アプリの設定とAPIキーを削除できます。AI設定の「キーを削除…」はサービスごとのキーを削除します。アプリを削除してもキーチェーンのキーは残るため、先に削除してください。開発者はお客様のデータを一切保持しません。AIサービスに送った内容は、そのサービスのポリシーに従って保存・削除されます。</li>
+<li><strong>アクセスの管理</strong>：アプリがアクセスできるファイルやフォルダはお客様が決めます</li>
+</ul>
+<h2>第三者のAIサービス事業者</h2>
+<p>AI分析を利用する場合、データは第三者の事業者で処理されることがあります。各社のプライバシーポリシーをお読みください。</p>
+<ul>
+<li><a href="https://openai.com/privacy/">OpenAIのプライバシーポリシー</a></li>
+<li><a href="https://www.anthropic.com/privacy">Anthropicのプライバシーポリシー</a></li>
+<li><a href="https://policies.google.com/privacy">Googleのプライバシーポリシー</a></li>
+</ul>
+<h2>本ポリシーの変更</h2>
+<p>本プライバシーポリシーは随時更新することがあります。変更はアプリに反映されます。</p>
+<h2>お問い合わせ</h2>
+<p>本ポリシーに関するご質問は、次の連絡先までお寄せください。</p>
+<ul>
+<li>メール：<a href="mailto:dlubinskii@gmail.com">dlubinskii@gmail.com</a></li>
+</ul>
+<p><em>本ポリシーは上記の日付から有効で、LogParserAIのすべてのユーザに適用されます。</em></p>
+</body>
+</html>
