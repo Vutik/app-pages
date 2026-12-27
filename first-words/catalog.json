@@ -66,7 +66,7 @@
    "scene": "3d/grandma.usdz",
    "background": "#EFE4F7",
    "text": {
-    "en": "nana",
+    "en": "granny",
     "ru": "баба",
     "pl": "baba",
     "uk": "баба",
@@ -431,7 +431,7 @@
     "ar": "حليب",
     "he": "חלב",
     "hi": "दूध",
-    "zh-Hans": "奶奶喝",
+    "zh-Hans": "牛奶",
     "ja": "ミルク",
     "ko": "우유"
    }
@@ -472,7 +472,7 @@
    "scene": "3d/banana.usdz",
    "background": "#EFE4F7",
    "text": {
-    "en": "nana",
+    "en": "banana",
     "ru": "банан",
     "pl": "banan",
     "uk": "банан",
