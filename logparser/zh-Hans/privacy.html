@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hans">
+<html lang="zh-Hans" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,9 +12,9 @@ nav { font-size: .9rem; }
 </style>
 </head>
 <body>
-<nav><a href="../privacy.html">English</a> · <strong>简体中文</strong> · <a href="../es/privacy.html">Español</a> · <a href="../de/privacy.html">Deutsch</a> · <a href="../ja/privacy.html">日本語</a></nav>
+<nav><a href="../privacy.html">English</a> · <strong>简体中文</strong> · <a href="../zh-Hant/privacy.html">繁體中文</a> · <a href="../ja/privacy.html">日本語</a> · <a href="../ko/privacy.html">한국어</a> · <a href="../de/privacy.html">Deutsch</a> · <a href="../fr/privacy.html">Français</a> · <a href="../es/privacy.html">Español</a> · <a href="../pt-BR/privacy.html">Português (Brasil)</a> · <a href="../it/privacy.html">Italiano</a> · <a href="../ru/privacy.html">Русский</a> · <a href="../tr/privacy.html">Türkçe</a> · <a href="../pl/privacy.html">Polski</a> · <a href="../nl/privacy.html">Nederlands</a> · <a href="../id/privacy.html">Bahasa Indonesia</a> · <a href="../vi/privacy.html">Tiếng Việt</a> · <a href="../th/privacy.html">ไทย</a> · <a href="../ar/privacy.html">العربية</a> · <a href="../hi/privacy.html">हिन्दी</a> · <a href="../uk/privacy.html">Українська</a></nav>
 <h1>LogParserAI 隐私政策</h1>
-<p><strong>最后更新：2026 年 12 月 24 日</strong></p>
+<p><strong>最后更新：2026 年 12 月 28 日</strong></p>
 <h2>概述</h2>
 <p>LogParserAI 是一款 macOS 应用，帮助开发者和系统管理员通过高级解析功能和 AI 分析来查看日志文件。我们重视你的隐私，并如实说明本应用的工作方式。</p>
 <h2>数据的收集与使用</h2>
@@ -29,9 +29,17 @@ nav { font-size: .9rem; }
 <li><strong>AI 分析</strong>：使用 AI 日志分析时，日志记录和你的问题会从你的 Mac 发送到你已连接的 AI 服务（Groq、Google Gemini、Cerebras、Mistral、OpenRouter、OpenAI、Anthropic 或你自己的服务器），且仅在你为该服务授权之后。你可以连接多个服务：当某个服务达到上限或出错时，同一请求会发给下一个你已授权的服务。你可以在 AI 设置中撤销授权。</li>
 <li><strong>发送哪些内容</strong>：你选中的记录。如果没有选中任何记录，“问 AI”最多取当前页最新的 1,000 条记录；此时窗口会显示有多少条记录以及发给哪个服务（或只留在你的 Mac 上），在你点按该窗口中的按钮之前不会发送任何内容。如果文本超出服务的容量，只发送其中一部分。“建议正则表达式”只发送几行示例。</li>
 <li><strong>Mac 上的模型</strong>：Apple 设备端模型（如可用）、Ollama 和 LM Studio 无需密钥，应用只把文本发给你自己的 Mac。Ollama 的云端模型不会被使用。开启 LM Link 后，LM Studio 可能在你的其他设备上运行模型，而应用无法察觉；你自行搭建的转发服务器或隧道也是如此。“其他（兼容 OpenAI）”地址即使指向本机，也按云服务处理。</li>
+<li><strong>Claude Code 和 Codex CLI（可选）</strong>：如果你安装了其中一种命令行工具以及应用的辅助脚本，可以把它添加为一项服务；在你添加并授权之前它处于关闭状态。应用把同样的文本交给你 Mac 上的脚本，由该工具以其所登录的账户发送给 Anthropic（Claude Code）或 OpenAI（Codex），适用该公司的条款和隐私政策。这不属于在本机处理，开启“日志只留在本机”时不会使用这些工具。工具启动时其操作功能处于关闭状态。如果你设置了全局指令（AGENTS.md），Codex 也会发送它们。</li>
+<li><strong>复制提示词（可选）</strong>：当没有格式适合某个日志时，“复制提示词”会把说明和日志中最多 5 行示例放到剪贴板；“复制修改请求”会放入未能生效的模式以及它读不出的行。应用本身不发送任何内容。粘贴之后的处理由你和你粘贴到的服务决定，请先检查这些行。</li>
 <li><strong>日志只留在本机</strong>：开启此选项后只询问这些模型，任何云服务都收不到日志文本，即使本地模型出错也一样。每条回答都会注明在哪里处理。</li>
 <li><strong>API 密钥</strong>：AI 服务的 API 密钥安全地保存在本机钥匙串中。</li>
 <li><strong>由你控制</strong>：AI 功能是可选的，只有你主动操作时才会启用。</li>
+</ul>
+<h3>MCP 服务器（可选，默认关闭）</h3>
+<ul>
+<li><strong>用途</strong>：在“设置”&gt;“MCP 服务器”中，你可以允许 Mac 上的 MCP 客户端（例如 Claude Code 或 Codex CLI）读取你所选文件夹中的日志。在你开启并添加文件夹之前，不会读取任何内容。</li>
+<li><strong>哪些内容离开应用</strong>：当所连接的程序请求时，日志文本、文件名以及你存储的过滤器和高亮规则会交给它。该程序通常会按其自身的条款和隐私政策把这些内容发送给它的 AI 服务（例如 Anthropic 或 OpenAI）。“日志只留在本机”和 AI 授权不适用于它。日志可能包含个人数据或机密信息。</li>
+<li><strong>连接方式</strong>：该程序要么以无窗口方式启动应用，要么仅在你的 Mac 本机（127.0.0.1）上使用保存在钥匙串中的访问令牌连接。它可以更改格式以及配置中的过滤器和高亮规则，并把结果文件写入所选文件夹；它无法读取你的 AI 密钥，也无法购买任何内容。“重置所有设置”会删除这些文件夹和令牌。它还可以把该程序发来的日志文本保存在应用自己的存储空间中，直到程序将其删除或你使用“重置所有设置”。</li>
 </ul>
 <h3>购买</h3>
 <ul>
@@ -39,7 +47,8 @@ nav { font-size: .9rem; }
 </ul>
 <h3>网络使用</h3>
 <ul>
-<li><strong>AI 服务</strong>：只有当你主动使用 AI 分析功能时才发送日志文本。打开 AI 设置或向导中的 AI 步骤时，应用会向你的 Mac 查询 Ollama 或 LM Studio 是否在运行。</li>
+<li><strong>AI 服务</strong>：只有当你主动使用 AI 分析功能时，或由你连接的 MCP 客户端（见上文），日志文本才会发送给 AI 服务。打开 AI 设置时，应用会向你的 Mac 查询 Ollama 或 LM Studio 是否在运行。</li>
+<li><strong>程序输出</strong>：你从终端传入应用的内容会以文件形式保存在你的 Mac 上、应用自己的存储空间中。最后一行写入满一周后，会在应用下次启动时删除；使用“重置所有设置”可立即删除。</li>
 <li><strong>无分析统计</strong>：我们不收集使用统计或遥测数据。</li>
 <li><strong>无自动更新</strong>：应用不会自行检查更新，也不会向我们的服务器发送数据。</li>
 </ul>
@@ -47,12 +56,13 @@ nav { font-size: .9rem; }
 <h3>本地存储</h3>
 <ul>
 <li>应用的所有数据都保存在你的 Mac 上</li>
-<li>日志文件留在你的系统中，不会上传到任何地方</li>
+<li>日志文件保留在你的 Mac 上，应用不会上传它们；日志文本仅按“AI 功能”和“MCP 服务器”中所述的方式离开你的 Mac</li>
 <li>偏好设置保存在 macOS 的标准位置</li>
 </ul>
 <h3>第三方服务</h3>
 <p>使用 AI 功能时，数据可能由以下各方处理：</p>
 <ul>
+<li>Groq、Cerebras、Mistral、OpenRouter（如已配置）</li>
 <li>OpenAI（如已配置）</li>
 <li>Anthropic（如已配置）</li>
 <li>Google Gemini（如已配置）</li>
@@ -62,7 +72,7 @@ nav { font-size: .9rem; }
 <h2>数据安全</h2>
 <ul>
 <li><strong>沙盒</strong>：LogParserAI 在 macOS 沙盒中运行，更加安全</li>
-<li><strong>文件访问</strong>：应用只访问你明确打开的文件</li>
+<li><strong>文件访问</strong>：应用只访问你明确打开的文件以及你为 MCP 客户端添加的文件夹</li>
 <li><strong>钥匙串</strong>：API 密钥等敏感数据保存在安全的 macOS 钥匙串中</li>
 <li><strong>不擅自传输</strong>：没有你的明确操作，日志文件绝不会被传输</li>
 </ul>
@@ -79,6 +89,10 @@ nav { font-size: .9rem; }
 <li><a href="https://openai.com/privacy/">OpenAI 隐私政策</a></li>
 <li><a href="https://www.anthropic.com/privacy">Anthropic 隐私政策</a></li>
 <li><a href="https://policies.google.com/privacy">Google 隐私政策</a></li>
+<li><a href="https://groq.com/privacy-policy">Groq 隐私政策</a></li>
+<li><a href="https://www.cerebras.ai/privacy-policy">Cerebras 隐私政策</a></li>
+<li><a href="https://legal.mistral.ai/terms/privacy-policy">Mistral 隐私政策</a></li>
+<li><a href="https://openrouter.ai/privacy">OpenRouter 隐私政策</a></li>
 </ul>
 <h2>政策变更</h2>
 <p>我们可能不时更新本隐私政策，变更内容会体现在应用中。</p>

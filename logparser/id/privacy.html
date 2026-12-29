@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebijakan Privasi LogParserAI</title>
+<style>
+:root { color-scheme: light dark; }
+body { font: 16px/1.55 -apple-system, BlinkMacSystemFont, sans-serif; max-width: 42rem; margin: 0 auto; padding: 1.5rem; }
+h1 { font-size: 1.6rem; } h2 { font-size: 1.2rem; margin-top: 2rem; } h3 { font-size: 1rem; }
+nav { font-size: .9rem; }
+</style>
+</head>
+<body>
+<nav><a href="../privacy.html">English</a> · <a href="../zh-Hans/privacy.html">简体中文</a> · <a href="../zh-Hant/privacy.html">繁體中文</a> · <a href="../ja/privacy.html">日本語</a> · <a href="../ko/privacy.html">한국어</a> · <a href="../de/privacy.html">Deutsch</a> · <a href="../fr/privacy.html">Français</a> · <a href="../es/privacy.html">Español</a> · <a href="../pt-BR/privacy.html">Português (Brasil)</a> · <a href="../it/privacy.html">Italiano</a> · <a href="../ru/privacy.html">Русский</a> · <a href="../tr/privacy.html">Türkçe</a> · <a href="../pl/privacy.html">Polski</a> · <a href="../nl/privacy.html">Nederlands</a> · <strong>Bahasa Indonesia</strong> · <a href="../vi/privacy.html">Tiếng Việt</a> · <a href="../th/privacy.html">ไทย</a> · <a href="../ar/privacy.html">العربية</a> · <a href="../hi/privacy.html">हिन्दी</a> · <a href="../uk/privacy.html">Українська</a></nav>
+<h1>Kebijakan Privasi LogParserAI</h1>
+<p><strong>Terakhir diperbarui: 28 Desember 2026</strong></p>
+<h2>Ikhtisar</h2>
+<p>LogParserAI adalah aplikasi macOS yang dirancang untuk membantu pengembang dan administrator sistem menganalisis file log dengan kemampuan penguraian lanjutan dan analisis AI. Kami berkomitmen melindungi privasi Anda dan terbuka tentang cara kerja aplikasi kami.</p>
+<h2>Pengumpulan dan Penggunaan Data</h2>
+<h3>Pemrosesan Data Lokal</h3>
+<ul>
+<li><strong>File log</strong>: LogParserAI memproses file log secara lokal di Mac Anda. File log Anda tidak dikirim ke server kami.</li>
+<li><strong>Pengaturan aplikasi</strong>: Preferensi pengguna disimpan secara lokal dengan UserDefaults macOS.</li>
+<li><strong>File terbaru</strong>: Demi kemudahan, aplikasi menyimpan daftar file yang baru dibuka secara lokal.</li>
+</ul>
+<h3>Fitur AI</h3>
+<ul>
+<li><strong>Analisis AI</strong>: Saat Anda memakai analisis log dengan AI, catatan log dan pertanyaan Anda dikirim dari Mac Anda ke layanan AI yang Anda hubungkan (Groq, Google Gemini, Cerebras, Mistral, OpenRouter, OpenAI, Anthropic, atau server Anda sendiri), hanya setelah Anda mengizinkannya untuk layanan itu. Anda dapat menghubungkan beberapa: saat satu mencapai batas atau gagal, permintaan yang sama pindah ke layanan berikutnya yang Anda izinkan. Izin dapat dicabut di Pengaturan AI.</li>
+<li><strong>Apa yang dikirim</strong>: catatan yang Anda pilih. Jika tidak ada yang dipilih, “Tanya AI” mengambil hingga 1.000 catatan terbaru dari halaman yang ditampilkan; jendela lalu menunjukkan jumlah catatan dan layanan yang menerimanya, atau bahwa catatan tetap di Mac Anda, dan tidak ada yang dikirim sampai Anda mengeklik tombol di sana. Hanya sebagian teks yang dikirim jika terlalu besar bagi layanan. “Sarankan Regex” hanya mengirim beberapa baris contoh.</li>
+<li><strong>Model di Mac Anda</strong>: model Apple di perangkat (jika tersedia), Ollama, dan LM Studio tidak memerlukan kunci; aplikasi mengirim teks hanya ke Mac Anda sendiri. Model cloud Ollama tidak disertakan. Dengan LM Link aktif, LM Studio dapat menjalankan model di perangkat Anda yang lain, dan aplikasi tidak bisa mengetahuinya; hal yang sama berlaku untuk server atau tunnel yang Anda siapkan untuk meneruskan permintaan. Alamat “Lainnya (kompatibel OpenAI)” diperlakukan sebagai layanan cloud meskipun menunjuk ke Mac Anda.</li>
+<li><strong>Claude Code dan Codex CLI (opsional)</strong>: Jika Anda memasang salah satu alat baris perintah ini beserta skrip pembantu aplikasi, Anda dapat menambahkannya sebagai layanan; layanan itu nonaktif sampai Anda melakukannya dan mengizinkannya. Aplikasi menyerahkan teks yang sama ke skrip di Mac Anda, lalu alat mengirimnya ke Anthropic (Claude Code) atau OpenAI (Codex), dengan akun yang dipakai masuk dan sesuai ketentuan serta kebijakan privasi perusahaan tersebut. Ini bukan pemrosesan di Mac Anda, dan “Simpan log di Mac ini” tidak menyertakan alat-alat ini. Alat dijalankan dengan fitur alatnya dimatikan. Codex juga mengirim instruksi global Anda (AGENTS.md), jika ada.</li>
+<li><strong>Salin Prompt (opsional)</strong>: untuk log yang tidak cocok dengan format apa pun, “Salin Prompt” menaruh instruksi dan hingga 5 baris contoh log di papan klip; “Salin Permintaan Perbaikan” menaruh pola yang tidak berhasil beserta baris yang tidak terbaca. Aplikasi tidak mengirim apa pun. Yang terjadi setelah Anda menempel adalah urusan Anda dengan layanan tempat Anda menempel, jadi periksa dulu barisnya.</li>
+<li><strong>Simpan log di Mac ini</strong>: Dengan opsi ini hanya model lokal yang ditanya dan tidak ada layanan cloud yang menerima teks log, bahkan saat model gagal. Setiap jawaban menyebut tempat pemrosesannya.</li>
+<li><strong>Kunci API</strong>: Kunci API layanan AI disimpan dengan aman di rantai kunci lokal Anda.</li>
+<li><strong>Kendali pengguna</strong>: Fitur AI bersifat opsional dan memerlukan tindakan tegas pengguna untuk diaktifkan.</li>
+</ul>
+<h3>Server MCP (opsional, nonaktif secara default)</h3>
+<ul>
+<li><strong>Apa itu</strong>: di Pengaturan &gt; Server MCP Anda dapat mengizinkan klien MCP di Mac Anda, seperti Claude Code atau Codex CLI, membaca log dari folder pilihan Anda. Tidak ada yang dibaca sampai Anda menyalakannya dan menambahkan folder.</li>
+<li><strong>Apa yang keluar dari aplikasi</strong>: teks log, nama file, serta filter dan sorotan tersimpan dikirim ke program terhubung saat diminta. Program itu biasanya meneruskannya ke layanan AI-nya (misalnya Anthropic atau OpenAI) sesuai ketentuan dan kebijakan privasinya sendiri. “Simpan log di Mac ini” dan izin AI tidak berlaku untuknya. Log bisa berisi data pribadi atau rahasia.</li>
+<li><strong>Cara terhubung</strong>: program menjalankan app tanpa jendela, atau terhubung hanya di Mac Anda sendiri (127.0.0.1) dengan token akses yang disimpan di Rantai Kunci. Program dapat mengubah format serta filter dan sorotan profil, dan menulis file hasil ke folder pilihan; program tidak dapat membaca kunci AI Anda atau membeli apa pun. “Atur Ulang Semua Pengaturan” menghapus folder dan tokennya. Server juga dapat menyimpan teks log yang dikirim program, di penyimpanan app, sampai program menghapusnya atau Anda memakai “Atur Ulang Semua Pengaturan”.</li>
+</ul>
+<h3>Pembelian</h3>
+<ul>
+<li>Versi lengkap dibeli melalui App Store. Apple menangani pembayaran; pengembang tidak menerima rincian pembayaran. Aplikasi menanyakan StoreKit tentang harga dan apakah pembelian itu milik Anda.</li>
+</ul>
+<h3>Penggunaan Jaringan</h3>
+<ul>
+<li><strong>Layanan AI</strong>: Teks log dikirim ke layanan AI hanya saat Anda aktif memakai fitur analisis AI, atau oleh klien MCP yang Anda hubungkan (lihat di atas). Saat membuka Pengaturan AI, aplikasi menanyakan Mac Anda sendiri apakah Ollama atau LM Studio berjalan.</li>
+<li><strong>Keluaran program</strong>: yang Anda salurkan ke app dari Terminal disimpan sebagai file di Mac Anda, di penyimpanan app. Seminggu setelah baris terakhir, file dihapus saat app dijalankan berikutnya; “Atur Ulang Semua Pengaturan” menghapusnya segera.</li>
+<li><strong>Tanpa analitik</strong>: Kami tidak mengumpulkan analitik penggunaan atau telemetri.</li>
+<li><strong>Tanpa pembaruan otomatis</strong>: Aplikasi tidak memeriksa pembaruan secara otomatis atau mengirim data ke server kami.</li>
+</ul>
+<h2>Penyimpanan Data</h2>
+<h3>Penyimpanan Lokal</h3>
+<ul>
+<li>Semua data aplikasi disimpan secara lokal di Mac Anda</li>
+<li>File log tetap di Mac Anda dan aplikasi tidak mengunggahnya; teks log keluar dari Mac Anda hanya seperti dijelaskan di Fitur AI dan Server MCP</li>
+<li>Preferensi pengguna disimpan di lokasi standar macOS</li>
+</ul>
+<h3>Layanan Pihak Ketiga</h3>
+<p>Saat memakai fitur AI, data dapat diproses oleh:</p>
+<ul>
+<li>Groq, Cerebras, Mistral, OpenRouter (jika dikonfigurasi)</li>
+<li>OpenAI (jika dikonfigurasi)</li>
+<li>Anthropic (jika dikonfigurasi)</li>
+<li>Google Gemini (jika dikonfigurasi)</li>
+<li>Penyedia AI lain yang Anda konfigurasi</li>
+</ul>
+<p>Tinjau kebijakan privasi layanan tersebut jika Anda memilih memakai fitur AI.</p>
+<h2>Keamanan Data</h2>
+<ul>
+<li><strong>Sandbox</strong>: LogParserAI berjalan di sandbox macOS demi keamanan lebih baik</li>
+<li><strong>Akses file</strong>: Aplikasi hanya mengakses file yang Anda buka secara tegas dan folder yang Anda tambahkan untuk klien MCP</li>
+<li><strong>Rantai Kunci</strong>: Data sensitif seperti kunci API disimpan di Rantai Kunci macOS yang aman</li>
+<li><strong>Tanpa pengiriman data</strong>: File log Anda tidak pernah dikirim tanpa tindakan tegas Anda</li>
+</ul>
+<h2>Hak Pengguna</h2>
+<ul>
+<li><strong>Kendali data</strong>: Anda memegang kendali penuh atas data Anda</li>
+<li><strong>Menolak AI</strong>: Fitur AI sepenuhnya opsional</li>
+<li><strong>Penghapusan data</strong>: “Atur Ulang Semua Pengaturan” di menu Pengaturan menghapus pengaturan app dan kunci API Anda; “Hapus Kunci…” di Pengaturan AI menghapus kunci satu layanan. Menghapus app tidak menghapus kunci dari Rantai Kunci: hapus kunci lebih dulu. Pengembang tidak menyimpan data Anda; yang Anda kirim ke layanan AI disimpan dan dihapus sesuai kebijakan layanan itu.</li>
+<li><strong>Kendali akses</strong>: Anda mengatur file dan folder mana yang dapat diakses aplikasi</li>
+</ul>
+<h2>Layanan Pihak Ketiga</h2>
+<p>Jika Anda memilih memakai fitur analisis AI, data Anda dapat diproses oleh penyedia layanan AI pihak ketiga. Kami sarankan meninjau kebijakan privasi mereka:</p>
+<ul>
+<li><a href="https://openai.com/privacy/">Kebijakan Privasi OpenAI</a></li>
+<li><a href="https://www.anthropic.com/privacy">Kebijakan Privasi Anthropic</a></li>
+<li><a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a></li>
+<li><a href="https://groq.com/privacy-policy">Kebijakan Privasi Groq</a></li>
+<li><a href="https://www.cerebras.ai/privacy-policy">Kebijakan Privasi Cerebras</a></li>
+<li><a href="https://legal.mistral.ai/terms/privacy-policy">Kebijakan Privasi Mistral</a></li>
+<li><a href="https://openrouter.ai/privacy">Kebijakan Privasi OpenRouter</a></li>
+</ul>
+<h2>Perubahan Kebijakan Ini</h2>
+<p>Kami dapat memperbarui kebijakan privasi ini dari waktu ke waktu. Setiap perubahan akan tercermin dalam aplikasi.</p>
+<h2>Informasi Kontak</h2>
+<p>Jika ada pertanyaan tentang kebijakan privasi ini, hubungi kami:</p>
+<ul>
+<li>Email: <a href="mailto:dlubinskii@gmail.com">dlubinskii@gmail.com</a></li>
+</ul>
+<p><em>Kebijakan privasi ini berlaku sejak tanggal di atas dan berlaku bagi semua pengguna LogParserAI.</em></p>
+</body>
+</html>

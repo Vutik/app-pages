@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LogParserAI Gizlilik Politikası</title>
+<style>
+:root { color-scheme: light dark; }
+body { font: 16px/1.55 -apple-system, BlinkMacSystemFont, sans-serif; max-width: 42rem; margin: 0 auto; padding: 1.5rem; }
+h1 { font-size: 1.6rem; } h2 { font-size: 1.2rem; margin-top: 2rem; } h3 { font-size: 1rem; }
+nav { font-size: .9rem; }
+</style>
+</head>
+<body>
+<nav><a href="../privacy.html">English</a> · <a href="../zh-Hans/privacy.html">简体中文</a> · <a href="../zh-Hant/privacy.html">繁體中文</a> · <a href="../ja/privacy.html">日本語</a> · <a href="../ko/privacy.html">한국어</a> · <a href="../de/privacy.html">Deutsch</a> · <a href="../fr/privacy.html">Français</a> · <a href="../es/privacy.html">Español</a> · <a href="../pt-BR/privacy.html">Português (Brasil)</a> · <a href="../it/privacy.html">Italiano</a> · <a href="../ru/privacy.html">Русский</a> · <strong>Türkçe</strong> · <a href="../pl/privacy.html">Polski</a> · <a href="../nl/privacy.html">Nederlands</a> · <a href="../id/privacy.html">Bahasa Indonesia</a> · <a href="../vi/privacy.html">Tiếng Việt</a> · <a href="../th/privacy.html">ไทย</a> · <a href="../ar/privacy.html">العربية</a> · <a href="../hi/privacy.html">हिन्दी</a> · <a href="../uk/privacy.html">Українська</a></nav>
+<h1>LogParserAI Gizlilik Politikası</h1>
+<p><strong>Son güncelleme: 28 Aralık 2026</strong></p>
+<h2>Genel Bakış</h2>
+<p>LogParserAI, gelişmiş ayrıştırma ve AI analiziyle geliştiricilerin ve sistem yöneticilerinin günlük dosyalarını incelemesine yardımcı olan bir macOS uygulamasıdır. Gizliliğinizi korumayı ve uygulamanın nasıl çalıştığını açıkça anlatmayı taahhüt ediyoruz.</p>
+<h2>Veri Toplama ve Kullanımı</h2>
+<h3>Yerel Veri İşleme</h3>
+<ul>
+<li><strong>Günlük dosyaları</strong>: LogParserAI günlük dosyalarını Mac’inizde yerel olarak işler. Günlük dosyalarınız sunucularımıza gönderilmez.</li>
+<li><strong>Uygulama ayarları</strong>: Tercihler, macOS UserDefaults ile yerel olarak saklanır.</li>
+<li><strong>Son dosyalar</strong>: Kolaylık için uygulama, son açılan dosyaların listesini yerel olarak tutar.</li>
+</ul>
+<h3>AI Özellikleri</h3>
+<ul>
+<li><strong>AI analizi</strong>: AI destekli günlük analizini kullandığınızda kayıtlar ve sorunuz, Mac’inizden bağladığınız bir AI servisine (Groq, Google Gemini, Cerebras, Mistral, OpenRouter, OpenAI, Anthropic veya kendi sunucunuz) gönderilir; bu yalnızca o servis için izin verdikten sonra olur. Birkaç servis bağlayabilirsiniz: biri sınırına ulaştığında veya başarısız olduğunda aynı istek izin verdiğiniz sonrakine gider. İzni AI Ayarları’ndan geri çekebilirsiniz.</li>
+<li><strong>Ne gönderilir</strong>: seçtiğiniz kayıtlar. Hiçbir şey seçili değilse “AI’a Sor”, gösterilen sayfanın en yeni en çok 1.000 kaydını alır; pencere kaç kayıt olduğunu ve hangi servisin alacağını veya bunların Mac’inizde kalacağını gösterir ve oradaki bir düğmeyi tıklayana kadar hiçbir şey gönderilmez. Metin servis için çok büyükse yalnızca bir kısmı gönderilir. “Regex Öner” yalnızca birkaç örnek satır gönderir.</li>
+<li><strong>Mac’inizdeki modeller</strong>: Apple aygıt üstü modeli (varsa), Ollama ve LM Studio anahtar gerektirmez; uygulama metni yalnızca kendi Mac’inize gönderir. Ollama’nın bulut modelleri dahil edilmez. LM Link açıkken LM Studio modeli başka bir aygıtınızda çalıştırabilir ve uygulama bunu göremez; istekleri iletmek üzere kurduğunuz bir sunucu veya tünel için de aynısı geçerlidir. “Diğer (OpenAI uyumlu)” adresi, Mac’inizi gösterse bile bulut servisi sayılır.</li>
+<li><strong>Claude Code ve Codex CLI (isteğe bağlı)</strong>: Bu komut satırı araçlarından birini ve uygulamanın yardımcı betiğini yüklediyseniz servis olarak ekleyebilirsiniz; ekleyip izin verene kadar kapalıdır. Uygulama aynı metni Mac’inizdeki betiğe verir; araç da onu oturum açtığı hesapla ve o şirketin koşulları ile gizlilik politikasına göre Anthropic’e (Claude Code) veya OpenAI’ye (Codex) gönderir. Bu, Mac’inizde işleme değildir ve “Günlükleri bu Mac’te tut” bu araçları dışarıda bırakır. Araç, kendi araçları kapalı olarak başlatılır. Codex, varsa genel yönergelerinizi (AGENTS.md) de gönderir.</li>
+<li><strong>İstemi Kopyala (isteğe bağlı)</strong>: hiçbir biçimin uymadığı bir günlük için “İstemi Kopyala”, yönergeleri ve günlüğün en çok 5 örnek satırını panonuza koyar; “Düzeltme İsteğini Kopyala” işe yaramayan kalıbı ve okuyamadığı satırları koyar. Uygulama hiçbir şey göndermez. Yapıştırdıktan sonra olanlar sizinle yapıştırdığınız servis arasındadır; bu yüzden önce satırları denetleyin.</li>
+<li><strong>Günlükleri bu Mac’te tut</strong>: Bu seçenekle yalnızca yerel modellere sorulur ve başarısız olsalar bile hiçbir bulut servisi günlük metni almaz. Her yanıtta nerede işlendiği belirtilir.</li>
+<li><strong>API anahtarları</strong>: AI servislerinin API anahtarları yerel Anahtar Zinciri’nizde güvenle saklanır.</li>
+<li><strong>Kullanıcı denetimi</strong>: AI özellikleri isteğe bağlıdır ve etkinleşmesi için açık bir işlem gerekir.</li>
+</ul>
+<h3>MCP Sunucusu (isteğe bağlı, varsayılan olarak kapalı)</h3>
+<ul>
+<li><strong>Nedir</strong>: Ayarlar &gt; MCP Sunucusu’nda, Mac’inizdeki Claude Code veya Codex CLI gibi bir MCP istemcisinin seçtiğiniz klasörlerdeki günlükleri okumasına izin verebilirsiniz. Açıp bir klasör ekleyene kadar hiçbir şey okunmaz.</li>
+<li><strong>Uygulamadan ne çıkar</strong>: günlük metni, dosya adları ve kayıtlı filtre ile vurgularınız, istediğinde bağlı programa gider. O program genellikle bunları kendi koşulları ve gizlilik politikası uyarınca AI servisine (örneğin Anthropic veya OpenAI) gönderir. “Günlükleri bu Mac’te tut” ve AI izinleri buna uygulanmaz. Günlükler kişisel veri veya gizli bilgi içerebilir.</li>
+<li><strong>Nasıl bağlanır</strong>: program uygulamayı penceresiz başlatır veya yalnızca kendi Mac’inizde (127.0.0.1) Anahtar Zinciri’nde saklanan bir erişim belirteciyle bağlanır. Biçimleri ve profilin filtre ile vurgularını değiştirebilir, seçilen klasörlere sonuç dosyaları yazabilir; AI anahtarlarınızı okuyamaz ve hiçbir şey satın alamaz. “Tüm Ayarları Sıfırla” klasörlerini ve belirteci kaldırır. Programın gönderdiği günlük metnini de uygulamanın kendi depolama alanında, program silene veya siz “Tüm Ayarları Sıfırla”yı kullanana kadar tutabilir.</li>
+</ul>
+<h3>Satın Almalar</h3>
+<ul>
+<li>Tam sürüm App Store üzerinden satın alınır. Ödemeyi Apple yürütür; geliştirici hiçbir ödeme bilgisi almaz. Uygulama StoreKit’e fiyatı ve satın almanın size ait olup olmadığını sorar.</li>
+</ul>
+<h3>Ağ Kullanımı</h3>
+<ul>
+<li><strong>AI servisleri</strong>: Günlük metni yalnızca AI analiz özelliklerini kendiniz kullandığınızda veya bağladığınız bir MCP istemcisi aracılığıyla (yukarıya bakın) AI servisine gönderilir. AI Ayarları açıldığında uygulama kendi Mac’inize Ollama veya LM Studio’nun çalışıp çalışmadığını sorar.</li>
+<li><strong>Program çıktısı</strong>: Terminal’den uygulamaya yönlendirdikleriniz Mac’inizde, uygulamanın depolama alanında dosya olarak kaydedilir. Son satırdan bir hafta sonra uygulamanın bir sonraki açılışında silinir; “Tüm Ayarları Sıfırla” hemen siler.</li>
+<li><strong>Analiz yok</strong>: Kullanım istatistiği veya telemetri toplamıyoruz.</li>
+<li><strong>Otomatik güncelleme yok</strong>: Uygulama güncellemeleri kendiliğinden denetlemez ve sunucularımıza veri göndermez.</li>
+</ul>
+<h2>Veri Saklama</h2>
+<h3>Yerel Depolama</h3>
+<ul>
+<li>Tüm uygulama verileri Mac’inizde yerel olarak saklanır</li>
+<li>Günlük dosyaları Mac’inizde kalır ve uygulama bunları yüklemez; günlük metni Mac’inizden yalnızca AI Özellikleri ve MCP Sunucusu bölümlerinde anlatıldığı şekilde çıkar</li>
+<li>Tercihler standart macOS konumlarında saklanır</li>
+</ul>
+<h3>Üçüncü Taraf Servisler</h3>
+<p>AI özellikleri kullanılırken veriler şunlar tarafından işlenebilir:</p>
+<ul>
+<li>Groq, Cerebras, Mistral, OpenRouter (yapılandırılmışsa)</li>
+<li>OpenAI (yapılandırılmışsa)</li>
+<li>Anthropic (yapılandırılmışsa)</li>
+<li>Google Gemini (yapılandırılmışsa)</li>
+<li>Yapılandırdığınız diğer AI sağlayıcıları</li>
+</ul>
+<p>AI özelliklerini kullanmayı seçerseniz bu servislerin gizlilik politikalarını inceleyin.</p>
+<h2>Veri Güvenliği</h2>
+<ul>
+<li><strong>Korumalı alan</strong>: LogParserAI daha yüksek güvenlik için macOS korumalı alanında çalışır</li>
+<li><strong>Dosya erişimi</strong>: Uygulama yalnızca açıkça açtığınız dosyalara ve MCP istemcileri için eklediğiniz klasörlere erişir</li>
+<li><strong>Anahtar Zinciri</strong>: API anahtarları gibi hassas veriler güvenli macOS Anahtar Zinciri’nde saklanır</li>
+<li><strong>Veri iletimi yok</strong>: Günlük dosyalarınız açık bir işleminiz olmadan asla iletilmez</li>
+</ul>
+<h2>Kullanıcı Hakları</h2>
+<ul>
+<li><strong>Veri denetimi</strong>: Verileriniz üzerinde tam denetime sahipsiniz</li>
+<li><strong>AI’dan vazgeçme</strong>: AI özellikleri tamamen isteğe bağlıdır</li>
+<li><strong>Veri silme</strong>: Ayarlar menüsündeki “Tüm Ayarları Sıfırla” uygulama ayarlarını ve API anahtarlarınızı kaldırır; AI Ayarları’ndaki “Anahtarı Kaldır…” tek bir servisin anahtarını kaldırır. Uygulamayı silmek anahtarları Anahtar Zinciri’nden kaldırmaz: önce onları kaldırın. Geliştiricide hiçbir veriniz yoktur; bir AI servisine gönderdikleriniz o servisin politikasına göre saklanır ve silinir.</li>
+<li><strong>Erişim denetimi</strong>: Uygulamanın hangi dosya ve klasörlere erişebileceğini siz belirlersiniz</li>
+</ul>
+<h2>Üçüncü Taraf Servisler</h2>
+<p>AI analizini kullanmayı seçerseniz verileriniz üçüncü taraf AI servis sağlayıcıları tarafından işlenebilir. Gizlilik politikalarını incelemenizi öneririz:</p>
+<ul>
+<li><a href="https://openai.com/privacy/">OpenAI Gizlilik Politikası</a></li>
+<li><a href="https://www.anthropic.com/privacy">Anthropic Gizlilik Politikası</a></li>
+<li><a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a></li>
+<li><a href="https://groq.com/privacy-policy">Groq Gizlilik Politikası</a></li>
+<li><a href="https://www.cerebras.ai/privacy-policy">Cerebras Gizlilik Politikası</a></li>
+<li><a href="https://legal.mistral.ai/terms/privacy-policy">Mistral Gizlilik Politikası</a></li>
+<li><a href="https://openrouter.ai/privacy">OpenRouter Gizlilik Politikası</a></li>
+</ul>
+<h2>Bu Politikadaki Değişiklikler</h2>
+<p>Bu gizlilik politikasını zaman zaman güncelleyebiliriz. Değişiklikler uygulamaya yansıtılır.</p>
+<h2>İletişim</h2>
+<p>Bu gizlilik politikasıyla ilgili sorularınız için bize ulaşın:</p>
+<ul>
+<li>E-posta: <a href="mailto:dlubinskii@gmail.com">dlubinskii@gmail.com</a></li>
+</ul>
+<p><em>Bu gizlilik politikası yukarıda belirtilen tarihten itibaren geçerlidir ve tüm LogParserAI kullanıcıları için uygulanır.</em></p>
+</body>
+</html>

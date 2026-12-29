@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité de LogParserAI</title>
+<style>
+:root { color-scheme: light dark; }
+body { font: 16px/1.55 -apple-system, BlinkMacSystemFont, sans-serif; max-width: 42rem; margin: 0 auto; padding: 1.5rem; }
+h1 { font-size: 1.6rem; } h2 { font-size: 1.2rem; margin-top: 2rem; } h3 { font-size: 1rem; }
+nav { font-size: .9rem; }
+</style>
+</head>
+<body>
+<nav><a href="../privacy.html">English</a> · <a href="../zh-Hans/privacy.html">简体中文</a> · <a href="../zh-Hant/privacy.html">繁體中文</a> · <a href="../ja/privacy.html">日本語</a> · <a href="../ko/privacy.html">한국어</a> · <a href="../de/privacy.html">Deutsch</a> · <strong>Français</strong> · <a href="../es/privacy.html">Español</a> · <a href="../pt-BR/privacy.html">Português (Brasil)</a> · <a href="../it/privacy.html">Italiano</a> · <a href="../ru/privacy.html">Русский</a> · <a href="../tr/privacy.html">Türkçe</a> · <a href="../pl/privacy.html">Polski</a> · <a href="../nl/privacy.html">Nederlands</a> · <a href="../id/privacy.html">Bahasa Indonesia</a> · <a href="../vi/privacy.html">Tiếng Việt</a> · <a href="../th/privacy.html">ไทย</a> · <a href="../ar/privacy.html">العربية</a> · <a href="../hi/privacy.html">हिन्दी</a> · <a href="../uk/privacy.html">Українська</a></nav>
+<h1>Politique de confidentialité de LogParserAI</h1>
+<p><strong>Dernière mise à jour : 28 décembre 2026</strong></p>
+<h2>Présentation</h2>
+<p>LogParserAI est une application macOS conçue pour aider les développeurs et les administrateurs système à analyser des fichiers journaux grâce à des fonctions d’analyse avancées et à l’IA. Nous nous engageons à protéger votre vie privée et à expliquer en toute transparence le fonctionnement de l’application.</p>
+<h2>Collecte et utilisation des données</h2>
+<h3>Traitement local des données</h3>
+<ul>
+<li><strong>Fichiers journaux</strong> : LogParserAI traite les fichiers journaux localement sur votre Mac. Vos fichiers journaux ne sont pas transmis à nos serveurs.</li>
+<li><strong>Réglages de l’application</strong> : vos préférences sont enregistrées localement avec UserDefaults de macOS.</li>
+<li><strong>Fichiers récents</strong> : l’application conserve localement, pour plus de commodité, la liste des fichiers ouverts récemment.</li>
+</ul>
+<h3>Fonctions d’IA</h3>
+<ul>
+<li><strong>Analyse par IA</strong> : lorsque vous utilisez l’analyse des journaux par IA, des enregistrements et votre question sont envoyés depuis votre Mac à un service d’IA que vous avez connecté (Groq, Google Gemini, Cerebras, Mistral, OpenRouter, OpenAI, Anthropic ou votre propre serveur), uniquement après que vous l’avez autorisé pour ce service. Vous pouvez en connecter plusieurs : lorsque l’un atteint sa limite ou échoue, la même requête passe au suivant que vous avez autorisé. Vous pouvez retirer une autorisation dans les réglages IA.</li>
+<li><strong>Ce qui est envoyé</strong> : les enregistrements sélectionnés. Sans sélection, « Demander à l’IA » prend au maximum les 1 000 derniers enregistrements de la page affichée ; la fenêtre indique alors combien il y en a et quel service les reçoit, ou qu’ils restent sur votre Mac, et rien n’est envoyé tant que vous n’avez pas cliqué sur un bouton. Seule une partie du texte est envoyée s’il est trop volumineux pour le service. « Suggérer une regex » n’envoie que quelques lignes d’exemple.</li>
+<li><strong>Modèles sur votre Mac</strong> : le modèle Apple sur l’appareil (le cas échéant), Ollama et LM Studio ne nécessitent aucune clé ; l’application n’envoie le texte qu’à votre propre Mac. Les modèles cloud d’Ollama sont exclus. Avec LM Link activé, LM Studio peut exécuter un modèle sur un autre de vos appareils sans que l’application le sache ; il en va de même d’un serveur ou d’un tunnel que vous avez configuré pour transmettre les requêtes. Une adresse « Autre (compatible OpenAI) » est traitée comme un service cloud, même si elle désigne votre Mac.</li>
+<li><strong>Claude Code et Codex CLI (facultatif)</strong> : si vous avez installé l’un de ces outils en ligne de commande et le script auxiliaire de l’application, vous pouvez l’ajouter comme service ; il reste désactivé tant que vous ne l’avez pas ajouté et autorisé. L’application remet le même texte au script sur votre Mac, et l’outil l’envoie à Anthropic (Claude Code) ou à OpenAI (Codex), sous le compte auquel l’outil est connecté et selon les conditions et la politique de confidentialité de cette entreprise. Il ne s’agit pas d’un traitement sur votre Mac, et « Garder les journaux sur ce Mac » exclut ces outils. L’outil est lancé avec ses outils désactivés. Codex envoie aussi vos propres instructions globales (AGENTS.md), si vous en avez.</li>
+<li><strong>Copier l’invite (facultatif)</strong> : pour un journal auquel aucun format ne convient, « Copier l’invite » place dans le presse-papiers des instructions et jusqu’à 5 lignes d’exemple du journal ; « Copier la demande de correction » y place le motif qui n’a pas fonctionné et des lignes qu’il ne lit pas. L’application n’envoie rien. Ce qui se passe après le collage ne regarde que vous et le service dans lequel vous collez : vérifiez d’abord les lignes.</li>
+<li><strong>Garder les journaux sur ce Mac</strong> : avec cette option, seuls les modèles locaux sont interrogés et aucun service cloud ne reçoit le texte des journaux, même en cas d’échec. Chaque réponse indique où elle a été traitée.</li>
+<li><strong>Clés d’API</strong> : les clés d’API des services d’IA sont conservées en sécurité dans votre trousseau local.</li>
+<li><strong>Contrôle par l’utilisateur</strong> : les fonctions d’IA sont facultatives et nécessitent une action explicite de votre part.</li>
+</ul>
+<h3>Serveur MCP (facultatif, désactivé par défaut)</h3>
+<ul>
+<li><strong>De quoi il s’agit</strong> : dans Réglages &gt; Serveur MCP, vous pouvez permettre à un client MCP de votre Mac, tel que Claude Code ou Codex CLI, de lire les journaux des dossiers que vous choisissez. Rien n’est lu tant que vous ne l’avez pas activé et n’avez pas ajouté de dossier.</li>
+<li><strong>Ce qui quitte l’application</strong> : le texte des journaux, les noms de fichiers ainsi que vos filtres et surlignages enregistrés vont au programme connecté lorsqu’il les demande. Ce programme les transmet généralement à son service d’IA (par exemple Anthropic ou OpenAI) selon ses propres conditions et sa politique de confidentialité. « Garder les journaux sur ce Mac » et les autorisations d’IA ne s’y appliquent pas. Les journaux peuvent contenir des données personnelles ou des secrets.</li>
+<li><strong>Comment il se connecte</strong> : le programme lance l’application sans fenêtre, ou se connecte uniquement sur votre Mac (127.0.0.1) avec un jeton d’accès conservé dans le trousseau. Il peut modifier les formats ainsi que les filtres et surlignages du profil, et écrire des fichiers de résultats dans les dossiers choisis ; il ne peut ni lire vos clés d’IA ni rien acheter. « Réinitialiser tous les réglages » supprime ses dossiers et son jeton. Il peut aussi conserver le texte de journal que le programme lui envoie, dans l’espace de stockage de l’application, jusqu’à ce que le programme le supprime ou que vous utilisiez « Réinitialiser tous les réglages ».</li>
+</ul>
+<h3>Achats</h3>
+<ul>
+<li>La version complète s’achète sur l’App Store. Apple gère le paiement ; le développeur ne reçoit aucune information de paiement. L’application demande à StoreKit le prix et si vous possédez l’achat.</li>
+</ul>
+<h3>Utilisation du réseau</h3>
+<ul>
+<li><strong>Services d’IA</strong> : le texte des journaux n’est envoyé à un service d’IA que lorsque vous utilisez activement l’analyse par IA, ou par un client MCP que vous avez connecté (voir ci-dessus). À l’ouverture des réglages IA, l’application demande à votre propre Mac si Ollama ou LM Studio est en cours d’exécution.</li>
+<li><strong>Sortie des programmes</strong> : ce que vous redirigez vers l’application depuis Terminal est enregistré sous forme de fichiers sur votre Mac, dans l’espace de stockage de l’application. Une semaine après la dernière ligne, ils sont supprimés au lancement suivant de l’application ; « Réinitialiser tous les réglages » les supprime immédiatement.</li>
+<li><strong>Aucune statistique</strong> : nous ne collectons ni statistiques d’utilisation ni télémétrie.</li>
+<li><strong>Pas de mises à jour automatiques</strong> : l’application ne recherche pas automatiquement de mises à jour et n’envoie pas de données à nos serveurs.</li>
+</ul>
+<h2>Conservation des données</h2>
+<h3>Stockage local</h3>
+<ul>
+<li>Toutes les données de l’application sont enregistrées localement sur votre Mac</li>
+<li>Les fichiers journaux restent sur votre Mac et l’application ne les téléverse pas ; le texte des journaux ne quitte votre Mac que dans les cas décrits sous Fonctions d’IA et Serveur MCP</li>
+<li>Les préférences sont enregistrées aux emplacements standard de macOS</li>
+</ul>
+<h3>Services tiers</h3>
+<p>Lorsque vous utilisez les fonctions d’IA, les données peuvent être traitées par :</p>
+<ul>
+<li>Groq, Cerebras, Mistral, OpenRouter (s’ils sont configurés)</li>
+<li>OpenAI (s’il est configuré)</li>
+<li>Anthropic (s’il est configuré)</li>
+<li>Google Gemini (s’il est configuré)</li>
+<li>D’autres fournisseurs d’IA que vous configurez</li>
+</ul>
+<p>Veuillez consulter les politiques de confidentialité de ces services si vous choisissez d’utiliser les fonctions d’IA.</p>
+<h2>Sécurité des données</h2>
+<ul>
+<li><strong>Bac à sable</strong> : LogParserAI s’exécute dans un bac à sable macOS pour une sécurité renforcée</li>
+<li><strong>Accès aux fichiers</strong> : l’application n’accède qu’aux fichiers que vous ouvrez explicitement et aux dossiers que vous ajoutez pour les clients MCP</li>
+<li><strong>Trousseau</strong> : les données sensibles comme les clés d’API sont conservées dans le trousseau sécurisé de macOS</li>
+<li><strong>Aucune transmission de données</strong> : vos fichiers journaux ne sont jamais transmis sans action explicite de votre part</li>
+</ul>
+<h2>Vos droits</h2>
+<ul>
+<li><strong>Maîtrise des données</strong> : vous gardez le contrôle total de vos données</li>
+<li><strong>Refus de l’IA</strong> : les fonctions d’IA sont entièrement facultatives</li>
+<li><strong>Suppression des données</strong> : « Réinitialiser tous les réglages » dans le menu Réglages supprime les réglages de l’application et vos clés d’API ; « Supprimer la clé… » dans les réglages IA supprime la clé d’un service. Supprimer l’application ne retire pas les clés du trousseau : supprimez-les d’abord. Le développeur ne détient aucune de vos données ; ce que vous avez envoyé à un service d’IA est conservé et supprimé selon la politique de ce service.</li>
+<li><strong>Contrôle d’accès</strong> : vous choisissez les fichiers et dossiers auxquels l’application peut accéder</li>
+</ul>
+<h2>Services tiers</h2>
+<p>Si vous choisissez d’utiliser l’analyse par IA, vos données peuvent être traitées par des fournisseurs de services d’IA tiers. Nous vous recommandons de consulter leurs politiques de confidentialité :</p>
+<ul>
+<li><a href="https://openai.com/privacy/">Politique de confidentialité d’OpenAI</a></li>
+<li><a href="https://www.anthropic.com/privacy">Politique de confidentialité d’Anthropic</a></li>
+<li><a href="https://policies.google.com/privacy">Politique de confidentialité de Google</a></li>
+<li><a href="https://groq.com/privacy-policy">Politique de confidentialité de Groq</a></li>
+<li><a href="https://www.cerebras.ai/privacy-policy">Politique de confidentialité de Cerebras</a></li>
+<li><a href="https://legal.mistral.ai/terms/privacy-policy">Politique de confidentialité de Mistral</a></li>
+<li><a href="https://openrouter.ai/privacy">Politique de confidentialité d’OpenRouter</a></li>
+</ul>
+<h2>Modifications de cette politique</h2>
+<p>Nous pouvons mettre à jour cette politique de confidentialité de temps à autre. Toute modification sera reflétée dans l’application.</p>
+<h2>Contact</h2>
+<p>Pour toute question sur cette politique de confidentialité, contactez-nous :</p>
+<ul>
+<li>E-mail : <a href="mailto:dlubinskii@gmail.com">dlubinskii@gmail.com</a></li>
+</ul>
+<p><em>Cette politique de confidentialité prend effet à la date indiquée ci-dessus et s’applique à tous les utilisateurs de LogParserAI.</em></p>
+</body>
+</html>

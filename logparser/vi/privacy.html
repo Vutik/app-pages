@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính sách quyền riêng tư của LogParserAI</title>
+<style>
+:root { color-scheme: light dark; }
+body { font: 16px/1.55 -apple-system, BlinkMacSystemFont, sans-serif; max-width: 42rem; margin: 0 auto; padding: 1.5rem; }
+h1 { font-size: 1.6rem; } h2 { font-size: 1.2rem; margin-top: 2rem; } h3 { font-size: 1rem; }
+nav { font-size: .9rem; }
+</style>
+</head>
+<body>
+<nav><a href="../privacy.html">English</a> · <a href="../zh-Hans/privacy.html">简体中文</a> · <a href="../zh-Hant/privacy.html">繁體中文</a> · <a href="../ja/privacy.html">日本語</a> · <a href="../ko/privacy.html">한국어</a> · <a href="../de/privacy.html">Deutsch</a> · <a href="../fr/privacy.html">Français</a> · <a href="../es/privacy.html">Español</a> · <a href="../pt-BR/privacy.html">Português (Brasil)</a> · <a href="../it/privacy.html">Italiano</a> · <a href="../ru/privacy.html">Русский</a> · <a href="../tr/privacy.html">Türkçe</a> · <a href="../pl/privacy.html">Polski</a> · <a href="../nl/privacy.html">Nederlands</a> · <a href="../id/privacy.html">Bahasa Indonesia</a> · <strong>Tiếng Việt</strong> · <a href="../th/privacy.html">ไทย</a> · <a href="../ar/privacy.html">العربية</a> · <a href="../hi/privacy.html">हिन्दी</a> · <a href="../uk/privacy.html">Українська</a></nav>
+<h1>Chính sách quyền riêng tư của LogParserAI</h1>
+<p><strong>Cập nhật lần cuối: ngày 28 tháng 12 năm 2026</strong></p>
+<h2>Tổng quan</h2>
+<p>LogParserAI là ứng dụng macOS giúp lập trình viên và quản trị hệ thống phân tích tệp nhật ký bằng khả năng phân tích cú pháp nâng cao và AI. Chúng tôi cam kết bảo vệ quyền riêng tư của bạn và minh bạch về cách ứng dụng hoạt động.</p>
+<h2>Thu thập và sử dụng dữ liệu</h2>
+<h3>Xử lý dữ liệu trên máy</h3>
+<ul>
+<li><strong>Tệp nhật ký</strong>: LogParserAI xử lý tệp nhật ký ngay trên máy Mac của bạn. Tệp nhật ký không được truyền tới máy chủ của chúng tôi.</li>
+<li><strong>Cài đặt ứng dụng</strong>: tùy chọn của người dùng được lưu trên máy bằng UserDefaults của macOS.</li>
+<li><strong>Tệp gần đây</strong>: để thuận tiện, ứng dụng giữ trên máy danh sách các tệp mở gần đây.</li>
+</ul>
+<h3>Tính năng AI</h3>
+<ul>
+<li><strong>Phân tích AI</strong>: khi bạn dùng phân tích nhật ký bằng AI, bản ghi nhật ký và câu hỏi của bạn được gửi từ máy Mac tới dịch vụ AI bạn đã kết nối (Groq, Google Gemini, Cerebras, Mistral, OpenRouter, OpenAI, Anthropic hoặc máy chủ của riêng bạn), chỉ sau khi bạn cho phép với dịch vụ đó. Bạn có thể kết nối nhiều dịch vụ: khi một dịch vụ đạt giới hạn hoặc lỗi, cùng yêu cầu đó chuyển sang dịch vụ tiếp theo bạn đã cho phép. Bạn có thể thu hồi quyền trong Cài đặt AI.</li>
+<li><strong>Nội dung được gửi</strong>: các bản ghi bạn chọn. Nếu chưa chọn gì, “Hỏi AI” lấy tối đa 1.000 bản ghi mới nhất của trang đang hiển thị; sau đó cửa sổ cho biết có bao nhiêu bản ghi và dịch vụ nào nhận, hoặc chúng ở lại trên máy Mac, và không có gì được gửi cho đến khi bạn bấm nút ở đó. Chỉ một phần văn bản được gửi nếu quá lớn đối với dịch vụ. “Đề xuất regex” chỉ gửi vài dòng mẫu.</li>
+<li><strong>Mô hình trên máy Mac</strong>: mô hình trên thiết bị của Apple (nếu có), Ollama và LM Studio không cần khóa; ứng dụng chỉ gửi văn bản tới chính máy Mac của bạn. Không gồm mô hình đám mây của Ollama. Khi bật LM Link, LM Studio có thể chạy mô hình trên thiết bị khác của bạn và ứng dụng không biết được; máy chủ hoặc đường hầm bạn thiết lập để chuyển tiếp yêu cầu cũng vậy. Địa chỉ “Khác (tương thích OpenAI)” được coi là dịch vụ đám mây kể cả khi trỏ về máy Mac của bạn.</li>
+<li><strong>Claude Code và Codex CLI (không bắt buộc)</strong>: nếu bạn đã cài một trong các công cụ dòng lệnh này và tập lệnh hỗ trợ của ứng dụng, bạn có thể thêm nó làm dịch vụ; dịch vụ tắt cho đến khi bạn thêm và cho phép. Ứng dụng chuyển cùng văn bản đó cho tập lệnh trên máy Mac, công cụ gửi tới Anthropic (Claude Code) hoặc OpenAI (Codex) bằng tài khoản công cụ đang đăng nhập, theo điều khoản và chính sách quyền riêng tư của công ty đó. Đây không phải là xử lý trên máy Mac, và “Giữ nhật ký trên máy Mac này” loại các công cụ này ra. Công cụ được khởi động với các công cụ của nó bị tắt. Codex cũng gửi hướng dẫn chung của bạn (AGENTS.md), nếu có.</li>
+<li><strong>Sao chép lời nhắc (không bắt buộc)</strong>: với nhật ký không định dạng nào phù hợp, “Sao chép lời nhắc” đặt hướng dẫn và tối đa 5 dòng mẫu của nhật ký vào bảng nhớ tạm; “Sao chép yêu cầu sửa” đặt vào đó mẫu không hoạt động và các dòng nó không đọc được. Ứng dụng không gửi gì. Việc xảy ra sau khi bạn dán là giữa bạn và dịch vụ bạn dán vào, nên hãy xem lại các dòng trước.</li>
+<li><strong>Giữ nhật ký trên máy Mac này</strong>: với tùy chọn này chỉ hỏi các mô hình trên máy và không dịch vụ đám mây nào nhận văn bản nhật ký, kể cả khi chúng thất bại. Mỗi câu trả lời đều cho biết được xử lý ở đâu.</li>
+<li><strong>Khóa API</strong>: khóa API của dịch vụ AI được lưu an toàn trong chuỗi khóa trên máy.</li>
+<li><strong>Quyền kiểm soát của người dùng</strong>: tính năng AI là tùy chọn và cần người dùng chủ động thao tác mới kích hoạt.</li>
+</ul>
+<h3>Máy chủ MCP (không bắt buộc, mặc định tắt)</h3>
+<ul>
+<li><strong>Là gì</strong>: trong Cài đặt &gt; Máy chủ MCP, bạn có thể cho phép máy khách MCP trên máy Mac, như Claude Code hoặc Codex CLI, đọc nhật ký trong các thư mục bạn chọn. Không có gì được đọc cho đến khi bạn bật và thêm thư mục.</li>
+<li><strong>Nội dung rời ứng dụng</strong>: văn bản nhật ký, tên tệp cùng bộ lọc và tô sáng đã lưu được chuyển cho chương trình đã kết nối khi nó yêu cầu. Chương trình đó thường gửi tiếp tới dịch vụ AI của nó (ví dụ Anthropic hoặc OpenAI) theo điều khoản và chính sách quyền riêng tư riêng. “Giữ nhật ký trên máy Mac này” và các quyền AI không áp dụng cho nó. Nhật ký có thể chứa dữ liệu cá nhân hoặc bí mật.</li>
+<li><strong>Cách kết nối</strong>: chương trình khởi động ứng dụng không có cửa sổ, hoặc chỉ kết nối trên chính máy Mac của bạn (127.0.0.1) bằng mã truy cập lưu trong Chuỗi khóa. Nó có thể thay đổi định dạng cùng bộ lọc và tô sáng của hồ sơ, và ghi tệp kết quả vào thư mục đã chọn; nó không đọc được khóa AI của bạn hay mua bất cứ thứ gì. “Đặt lại mọi cài đặt” xóa thư mục và mã của nó. Nó cũng có thể giữ văn bản nhật ký mà chương trình gửi, trong bộ lưu trữ của ứng dụng, cho đến khi chương trình xóa hoặc bạn dùng “Đặt lại mọi cài đặt”.</li>
+</ul>
+<h3>Mua hàng</h3>
+<ul>
+<li>Bản đầy đủ được mua qua App Store. Apple xử lý thanh toán; nhà phát triển không nhận thông tin thanh toán. Ứng dụng hỏi StoreKit về giá và giao dịch mua có phải của bạn không.</li>
+</ul>
+<h3>Sử dụng mạng</h3>
+<ul>
+<li><strong>Dịch vụ AI</strong>: văn bản nhật ký chỉ được gửi tới dịch vụ AI khi bạn chủ động dùng tính năng phân tích AI, hoặc qua máy khách MCP bạn đã kết nối (xem trên). Khi mở Cài đặt AI, ứng dụng hỏi chính máy Mac của bạn xem Ollama hoặc LM Studio có đang chạy không.</li>
+<li><strong>Đầu ra chương trình</strong>: những gì bạn chuyển vào ứng dụng từ Terminal được lưu thành tệp trên máy Mac, trong bộ lưu trữ của ứng dụng. Một tuần sau dòng cuối cùng, chúng bị xóa khi ứng dụng khởi động lần tiếp theo; “Đặt lại mọi cài đặt” xóa ngay.</li>
+<li><strong>Không phân tích sử dụng</strong>: chúng tôi không thu thập số liệu sử dụng hay đo từ xa.</li>
+<li><strong>Không tự động cập nhật</strong>: ứng dụng không tự kiểm tra cập nhật hay gửi dữ liệu tới máy chủ của chúng tôi.</li>
+</ul>
+<h2>Lưu trữ dữ liệu</h2>
+<h3>Lưu trữ trên máy</h3>
+<ul>
+<li>Mọi dữ liệu ứng dụng được lưu trên máy Mac của bạn</li>
+<li>Tệp nhật ký ở lại trên máy Mac và ứng dụng không tải chúng lên; văn bản nhật ký chỉ rời máy Mac theo cách mô tả ở Tính năng AI và Máy chủ MCP</li>
+<li>Tùy chọn người dùng được lưu ở vị trí chuẩn của macOS</li>
+</ul>
+<h3>Dịch vụ bên thứ ba</h3>
+<p>Khi dùng tính năng AI, dữ liệu có thể được xử lý bởi:</p>
+<ul>
+<li>Groq, Cerebras, Mistral, OpenRouter (nếu đã cấu hình)</li>
+<li>OpenAI (nếu đã cấu hình)</li>
+<li>Anthropic (nếu đã cấu hình)</li>
+<li>Google Gemini (nếu đã cấu hình)</li>
+<li>Các nhà cung cấp AI khác bạn cấu hình</li>
+</ul>
+<p>Vui lòng xem chính sách quyền riêng tư của các dịch vụ này nếu bạn chọn dùng tính năng AI.</p>
+<h2>Bảo mật dữ liệu</h2>
+<ul>
+<li><strong>Sandbox</strong>: LogParserAI chạy trong sandbox của macOS để tăng bảo mật</li>
+<li><strong>Truy cập tệp</strong>: ứng dụng chỉ truy cập tệp bạn chủ động mở và các thư mục bạn thêm cho máy khách MCP</li>
+<li><strong>Chuỗi khóa</strong>: dữ liệu nhạy cảm như khóa API được lưu trong Chuỗi khóa an toàn của macOS</li>
+<li><strong>Không truyền dữ liệu</strong>: tệp nhật ký của bạn không bao giờ được truyền đi nếu bạn không chủ động thao tác</li>
+</ul>
+<h2>Quyền của người dùng</h2>
+<ul>
+<li><strong>Kiểm soát dữ liệu</strong>: bạn toàn quyền kiểm soát dữ liệu của mình</li>
+<li><strong>Không dùng AI</strong>: tính năng AI hoàn toàn tùy chọn</li>
+<li><strong>Xóa dữ liệu</strong>: “Đặt lại mọi cài đặt” trong menu Cài đặt xóa cài đặt ứng dụng và khóa API của bạn; “Xóa khóa…” trong Cài đặt AI xóa khóa của một dịch vụ. Xóa ứng dụng không xóa khóa khỏi Chuỗi khóa: hãy xóa khóa trước. Nhà phát triển không giữ dữ liệu nào của bạn; những gì bạn gửi tới dịch vụ AI được lưu và xóa theo chính sách của dịch vụ đó.</li>
+<li><strong>Kiểm soát truy cập</strong>: bạn quyết định ứng dụng được truy cập tệp và thư mục nào</li>
+</ul>
+<h2>Dịch vụ bên thứ ba</h2>
+<p>Nếu bạn chọn dùng phân tích AI, dữ liệu của bạn có thể được nhà cung cấp dịch vụ AI bên thứ ba xử lý. Bạn nên xem chính sách quyền riêng tư của họ:</p>
+<ul>
+<li><a href="https://openai.com/privacy/">Chính sách quyền riêng tư của OpenAI</a></li>
+<li><a href="https://www.anthropic.com/privacy">Chính sách quyền riêng tư của Anthropic</a></li>
+<li><a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a></li>
+<li><a href="https://groq.com/privacy-policy">Chính sách quyền riêng tư của Groq</a></li>
+<li><a href="https://www.cerebras.ai/privacy-policy">Chính sách quyền riêng tư của Cerebras</a></li>
+<li><a href="https://legal.mistral.ai/terms/privacy-policy">Chính sách quyền riêng tư của Mistral</a></li>
+<li><a href="https://openrouter.ai/privacy">Chính sách quyền riêng tư của OpenRouter</a></li>
+</ul>
+<h2>Thay đổi chính sách</h2>
+<p>Chúng tôi có thể thỉnh thoảng cập nhật chính sách này. Mọi thay đổi sẽ được thể hiện trong ứng dụng.</p>
+<h2>Liên hệ</h2>
+<p>Nếu có câu hỏi về chính sách quyền riêng tư này, hãy liên hệ với chúng tôi:</p>
+<ul>
+<li>Email: <a href="mailto:dlubinskii@gmail.com">dlubinskii@gmail.com</a></li>
+</ul>
+<p><em>Chính sách quyền riêng tư này có hiệu lực từ ngày nêu trên và áp dụng cho mọi người dùng LogParserAI.</em></p>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="nl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacybeleid van LogParserAI</title>
+<style>
+:root { color-scheme: light dark; }
+body { font: 16px/1.55 -apple-system, BlinkMacSystemFont, sans-serif; max-width: 42rem; margin: 0 auto; padding: 1.5rem; }
+h1 { font-size: 1.6rem; } h2 { font-size: 1.2rem; margin-top: 2rem; } h3 { font-size: 1rem; }
+nav { font-size: .9rem; }
+</style>
+</head>
+<body>
+<nav><a href="../privacy.html">English</a> · <a href="../zh-Hans/privacy.html">简体中文</a> · <a href="../zh-Hant/privacy.html">繁體中文</a> · <a href="../ja/privacy.html">日本語</a> · <a href="../ko/privacy.html">한국어</a> · <a href="../de/privacy.html">Deutsch</a> · <a href="../fr/privacy.html">Français</a> · <a href="../es/privacy.html">Español</a> · <a href="../pt-BR/privacy.html">Português (Brasil)</a> · <a href="../it/privacy.html">Italiano</a> · <a href="../ru/privacy.html">Русский</a> · <a href="../tr/privacy.html">Türkçe</a> · <a href="../pl/privacy.html">Polski</a> · <strong>Nederlands</strong> · <a href="../id/privacy.html">Bahasa Indonesia</a> · <a href="../vi/privacy.html">Tiếng Việt</a> · <a href="../th/privacy.html">ไทย</a> · <a href="../ar/privacy.html">العربية</a> · <a href="../hi/privacy.html">हिन्दी</a> · <a href="../uk/privacy.html">Українська</a></nav>
+<h1>Privacybeleid van LogParserAI</h1>
+<p><strong>Laatst bijgewerkt: 28 december 2026</strong></p>
+<h2>Overzicht</h2>
+<p>LogParserAI is een macOS-programma dat ontwikkelaars en systeembeheerders helpt logbestanden te analyseren met geavanceerde parsemogelijkheden en AI. We beschermen je privacy en zijn open over hoe het programma werkt.</p>
+<h2>Verzameling en gebruik van gegevens</h2>
+<h3>Lokale gegevensverwerking</h3>
+<ul>
+<li><strong>Logbestanden</strong>: LogParserAI verwerkt logbestanden lokaal op je Mac. Je logbestanden worden niet naar onze servers gestuurd.</li>
+<li><strong>Programma-instellingen</strong>: voorkeuren worden lokaal bewaard met UserDefaults van macOS.</li>
+<li><strong>Recente bestanden</strong>: voor het gemak houdt het programma lokaal een lijst van recent geopende bestanden bij.</li>
+</ul>
+<h3>AI-functies</h3>
+<ul>
+<li><strong>AI-analyse</strong>: als je logbestanden met AI analyseert, worden records en je vraag van je Mac naar een door jou verbonden AI-dienst gestuurd (Groq, Google Gemini, Cerebras, Mistral, OpenRouter, OpenAI, Anthropic of je eigen server), en pas nadat je dat voor die dienst hebt toegestaan. Je kunt er meerdere verbinden: als er een aan zijn limiet zit of faalt, gaat hetzelfde verzoek naar de volgende die je hebt toegestaan. Een toestemming kun je intrekken in de AI-instellingen.</li>
+<li><strong>Wat er wordt verstuurd</strong>: de records die je hebt geselecteerd. Is er niets geselecteerd, dan neemt ‘Vraag AI’ maximaal de laatste 1000 records van de getoonde pagina; het venster laat dan zien hoeveel records het zijn en welke dienst ze krijgt, of dat ze op je Mac blijven, en er wordt niets verstuurd totdat je daar op een knop klikt. Is de tekst te groot voor de dienst, dan wordt slechts een deel verstuurd. ‘Stel regex voor’ stuurt alleen een paar voorbeeldregels.</li>
+<li><strong>Modellen op je Mac</strong>: het Apple-model op het apparaat (waar beschikbaar), Ollama en LM Studio hebben geen sleutel nodig; het programma stuurt de tekst alleen naar je eigen Mac. De cloudmodellen van Ollama zijn weggelaten. Met LM Link aan kan LM Studio een model op een ander apparaat van je draaien, en het programma kan dat niet zien; hetzelfde geldt voor een server of tunnel die je hebt ingesteld om verzoeken door te sturen. Een adres ‘Overig (OpenAI-compatibel)’ wordt als clouddienst behandeld, ook als het naar je Mac wijst.</li>
+<li><strong>Claude Code en Codex CLI (optioneel)</strong>: als je een van deze opdrachtregelprogramma’s en het hulpscript van het programma hebt geïnstalleerd, kun je het als dienst toevoegen; het staat uit totdat je dat doet en toestemming geeft. Het programma geeft dezelfde tekst aan het script op je Mac, en het hulpprogramma stuurt die naar Anthropic (Claude Code) of OpenAI (Codex), onder het account waarmee het is ingelogd en volgens de voorwaarden en het privacybeleid van dat bedrijf. Dit is geen verwerking op je Mac, en ‘Houd logbestanden op deze Mac’ sluit deze hulpprogramma’s uit. Het hulpprogramma wordt gestart met zijn tools uitgeschakeld. Codex stuurt ook je eigen globale instructies (AGENTS.md), als je die hebt.</li>
+<li><strong>Kopieer prompt (optioneel)</strong>: voor een logbestand waarbij geen indeling past, zet ‘Kopieer prompt’ instructies en maximaal 5 voorbeeldregels van het logbestand op je klembord; ‘Kopieer correctieverzoek’ zet daar het patroon dat niet werkte en regels die het niet leest. Het programma verstuurt niets. Wat er na het plakken gebeurt, is iets tussen jou en de dienst waarin je plakt, dus controleer eerst de regels.</li>
+<li><strong>Houd logbestanden op deze Mac</strong>: met deze optie worden alleen de lokale modellen bevraagd en krijgt geen clouddienst logtekst, ook niet als ze falen. Elk antwoord vermeldt waar het is verwerkt.</li>
+<li><strong>API-sleutels</strong>: API-sleutels van AI-diensten worden veilig in je lokale sleutelhanger bewaard.</li>
+<li><strong>Zeggenschap</strong>: AI-functies zijn optioneel en worden alleen na een uitdrukkelijke handeling actief.</li>
+</ul>
+<h3>MCP-server (optioneel, standaard uit)</h3>
+<ul>
+<li><strong>Wat het is</strong>: in Instellingen &gt; MCP-server kun je een MCP-client op je Mac, zoals Claude Code of Codex CLI, logbestanden laten lezen uit mappen die je kiest. Er wordt niets gelezen totdat je de server aanzet en een map toevoegt.</li>
+<li><strong>Wat het programma verlaat</strong>: logtekst, bestandsnamen en je bewaarde filters en markeringen gaan naar het verbonden programma wanneer het erom vraagt. Dat programma stuurt ze meestal door naar zijn AI-dienst (bijvoorbeeld Anthropic of OpenAI) onder zijn eigen voorwaarden en privacybeleid. ‘Houd logbestanden op deze Mac’ en de AI-toestemmingen gelden daar niet voor. Logbestanden kunnen persoonsgegevens of geheimen bevatten.</li>
+<li><strong>Hoe het verbinding maakt</strong>: het programma start de app zonder venster, of maakt alleen op je eigen Mac (127.0.0.1) verbinding met een toegangstoken uit de sleutelhanger. Het kan de indelingen en de filters en markeringen van het profiel wijzigen en resultaatbestanden in de gekozen mappen schrijven; het kan je AI-sleutels niet lezen en niets kopen. ‘Zet alle instellingen terug’ verwijdert de mappen en de token. Het kan ook logtekst die het programma stuurt in de opslag van de app bewaren, totdat het programma die verwijdert of jij ‘Zet alle instellingen terug’ gebruikt.</li>
+</ul>
+<h3>Aankopen</h3>
+<ul>
+<li>De volledige versie koop je via de App Store. Apple verwerkt de betaling; de ontwikkelaar ontvangt geen betaalgegevens. Het programma vraagt StoreKit naar de prijs en of de aankoop van jou is.</li>
+</ul>
+<h3>Netwerkgebruik</h3>
+<ul>
+<li><strong>AI-diensten</strong>: logtekst wordt alleen naar een AI-dienst gestuurd als je zelf AI-analyse gebruikt, of door een MCP-client die je hebt verbonden (zie hierboven). Bij het openen van de AI-instellingen vraagt het programma aan je eigen Mac of Ollama of LM Studio draait.</li>
+<li><strong>Programma-uitvoer</strong>: wat je vanuit Terminal naar de app doorsluist, wordt als bestanden op je Mac bewaard, in de opslag van de app. Een week na de laatste regel worden ze verwijderd bij de volgende start van de app; ‘Zet alle instellingen terug’ verwijdert ze meteen.</li>
+<li><strong>Geen analyses</strong>: we verzamelen geen gebruiksstatistieken of telemetrie.</li>
+<li><strong>Geen automatische updates</strong>: het programma zoekt niet zelf naar updates en stuurt geen gegevens naar onze servers.</li>
+</ul>
+<h2>Gegevensopslag</h2>
+<h3>Lokale opslag</h3>
+<ul>
+<li>Alle gegevens van het programma worden lokaal op je Mac bewaard</li>
+<li>Logbestanden blijven op je Mac en het programma uploadt ze niet; logtekst verlaat je Mac alleen zoals beschreven onder AI-functies en MCP-server</li>
+<li>Voorkeuren worden op de standaardplekken van macOS bewaard</li>
+</ul>
+<h3>Diensten van derden</h3>
+<p>Bij gebruik van AI-functies kunnen gegevens worden verwerkt door:</p>
+<ul>
+<li>Groq, Cerebras, Mistral, OpenRouter (indien ingesteld)</li>
+<li>OpenAI (indien ingesteld)</li>
+<li>Anthropic (indien ingesteld)</li>
+<li>Google Gemini (indien ingesteld)</li>
+<li>Andere AI-aanbieders die je instelt</li>
+</ul>
+<p>Lees het privacybeleid van deze diensten als je de AI-functies wilt gebruiken.</p>
+<h2>Gegevensbeveiliging</h2>
+<ul>
+<li><strong>Sandbox</strong>: LogParserAI draait voor extra veiligheid in een macOS-sandbox</li>
+<li><strong>Bestandstoegang</strong>: het programma opent alleen bestanden die je zelf opent en de mappen die je voor MCP-clients toevoegt</li>
+<li><strong>Sleutelhanger</strong>: gevoelige gegevens zoals API-sleutels worden in de beveiligde sleutelhanger van macOS bewaard</li>
+<li><strong>Geen gegevensoverdracht</strong>: je logbestanden worden nooit verstuurd zonder een uitdrukkelijke handeling van jou</li>
+</ul>
+<h2>Je rechten</h2>
+<ul>
+<li><strong>Zeggenschap over gegevens</strong>: je hebt volledige controle over je gegevens</li>
+<li><strong>Geen AI</strong>: AI-functies zijn volledig optioneel</li>
+<li><strong>Gegevens wissen</strong>: ‘Zet alle instellingen terug’ in het menu Instellingen verwijdert de instellingen van het programma en je API-sleutels; ‘Verwijder sleutel…’ in de AI-instellingen verwijdert de sleutel van één dienst. Het programma weggooien haalt de sleutels niet uit de sleutelhanger: verwijder ze eerst. De ontwikkelaar heeft geen gegevens van jou; wat je naar een AI-dienst hebt gestuurd, wordt volgens het beleid van die dienst bewaard en gewist.</li>
+<li><strong>Toegangsbeheer</strong>: jij bepaalt welke bestanden en mappen het programma kan openen</li>
+</ul>
+<h2>Diensten van derden</h2>
+<p>Als je AI-analyse gebruikt, kunnen je gegevens door externe AI-aanbieders worden verwerkt. We raden aan hun privacybeleid te lezen:</p>
+<ul>
+<li><a href="https://openai.com/privacy/">Privacybeleid van OpenAI</a></li>
+<li><a href="https://www.anthropic.com/privacy">Privacybeleid van Anthropic</a></li>
+<li><a href="https://policies.google.com/privacy">Privacybeleid van Google</a></li>
+<li><a href="https://groq.com/privacy-policy">Privacybeleid van Groq</a></li>
+<li><a href="https://www.cerebras.ai/privacy-policy">Privacybeleid van Cerebras</a></li>
+<li><a href="https://legal.mistral.ai/terms/privacy-policy">Privacybeleid van Mistral</a></li>
+<li><a href="https://openrouter.ai/privacy">Privacybeleid van OpenRouter</a></li>
+</ul>
+<h2>Wijzigingen in dit beleid</h2>
+<p>We kunnen dit privacybeleid van tijd tot tijd bijwerken. Wijzigingen worden in het programma weergegeven.</p>
+<h2>Contact</h2>
+<p>Heb je vragen over dit privacybeleid, neem dan contact met ons op:</p>
+<ul>
+<li>E-mail: <a href="mailto:dlubinskii@gmail.com">dlubinskii@gmail.com</a></li>
+</ul>
+<p><em>Dit privacybeleid geldt vanaf de bovengenoemde datum en is van toepassing op alle gebruikers van LogParserAI.</em></p>
+</body>
+</html>

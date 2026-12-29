@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polityka prywatności LogParserAI</title>
+<style>
+:root { color-scheme: light dark; }
+body { font: 16px/1.55 -apple-system, BlinkMacSystemFont, sans-serif; max-width: 42rem; margin: 0 auto; padding: 1.5rem; }
+h1 { font-size: 1.6rem; } h2 { font-size: 1.2rem; margin-top: 2rem; } h3 { font-size: 1rem; }
+nav { font-size: .9rem; }
+</style>
+</head>
+<body>
+<nav><a href="../privacy.html">English</a> · <a href="../zh-Hans/privacy.html">简体中文</a> · <a href="../zh-Hant/privacy.html">繁體中文</a> · <a href="../ja/privacy.html">日本語</a> · <a href="../ko/privacy.html">한국어</a> · <a href="../de/privacy.html">Deutsch</a> · <a href="../fr/privacy.html">Français</a> · <a href="../es/privacy.html">Español</a> · <a href="../pt-BR/privacy.html">Português (Brasil)</a> · <a href="../it/privacy.html">Italiano</a> · <a href="../ru/privacy.html">Русский</a> · <a href="../tr/privacy.html">Türkçe</a> · <strong>Polski</strong> · <a href="../nl/privacy.html">Nederlands</a> · <a href="../id/privacy.html">Bahasa Indonesia</a> · <a href="../vi/privacy.html">Tiếng Việt</a> · <a href="../th/privacy.html">ไทย</a> · <a href="../ar/privacy.html">العربية</a> · <a href="../hi/privacy.html">हिन्दी</a> · <a href="../uk/privacy.html">Українська</a></nav>
+<h1>Polityka prywatności LogParserAI</h1>
+<p><strong>Ostatnia aktualizacja: 28 grudnia 2026 r.</strong></p>
+<h2>Przegląd</h2>
+<p>LogParserAI to aplikacja dla macOS, która pomaga programistom i administratorom systemów analizować pliki logów dzięki zaawansowanemu parsowaniu i analizie AI. Dbamy o Twoją prywatność i jasno wyjaśniamy, jak działa aplikacja.</p>
+<h2>Zbieranie i wykorzystywanie danych</h2>
+<h3>Lokalne przetwarzanie danych</h3>
+<ul>
+<li><strong>Pliki logów</strong>: LogParserAI przetwarza pliki logów lokalnie na Twoim Macu. Nie są one przesyłane na nasze serwery.</li>
+<li><strong>Ustawienia aplikacji</strong>: preferencje są przechowywane lokalnie za pomocą UserDefaults w macOS.</li>
+<li><strong>Ostatnie pliki</strong>: dla wygody aplikacja przechowuje lokalnie listę ostatnio otwieranych plików.</li>
+</ul>
+<h3>Funkcje AI</h3>
+<ul>
+<li><strong>Analiza AI</strong>: gdy korzystasz z analizy logów przez AI, wpisy i Twoje pytanie są wysyłane z Twojego Maca do połączonej przez Ciebie usługi AI (Groq, Google Gemini, Cerebras, Mistral, OpenRouter, OpenAI, Anthropic lub własny serwer), i dopiero po wyrażeniu zgody dla tej usługi. Możesz połączyć kilka usług: gdy jedna osiągnie limit lub zawiedzie, to samo zapytanie trafia do następnej, na którą pozwolisz. Zgodę można cofnąć w ustawieniach AI.</li>
+<li><strong>Co jest wysyłane</strong>: zaznaczone przez Ciebie wpisy. Jeśli nic nie jest zaznaczone, „Zapytaj AI” bierze najwyżej 1000 najnowszych wpisów wyświetlanej strony; okno pokazuje wtedy, ile jest wpisów i która usługa je dostanie (lub że zostają na Twoim Macu), i nic nie jest wysyłane, dopóki nie klikniesz tam przycisku. Jeśli tekst jest za duży dla usługi, wysyłana jest tylko część. „Zaproponuj regex” wysyła tylko kilka przykładowych wierszy.</li>
+<li><strong>Modele na Twoim Macu</strong>: model Apple na urządzeniu (gdzie dostępny), Ollama i LM Studio nie wymagają klucza; aplikacja wysyła tekst tylko na Twojego Maca. Modele chmurowe Ollama są pominięte. Z włączonym LM Link program LM Studio może uruchamiać model na innym Twoim urządzeniu, a aplikacja tego nie widzi; to samo dotyczy serwera lub tunelu ustawionego przez Ciebie do przekazywania zapytań. Adres „Inna (zgodna z OpenAI)” jest traktowany jak usługa w chmurze, nawet jeśli wskazuje na Twojego Maca.</li>
+<li><strong>Claude Code i Codex CLI (opcjonalnie)</strong>: jeśli masz zainstalowane jedno z tych narzędzi wiersza poleceń oraz skrypt pomocniczy aplikacji, możesz dodać je jako usługę; pozostaje wyłączone, dopóki go nie dodasz i nie pozwolisz. Aplikacja przekazuje ten sam tekst skryptowi na Twoim Macu, a narzędzie wysyła go do Anthropic (Claude Code) lub OpenAI (Codex) z konta, na które jest zalogowane, na warunkach i zgodnie z polityką prywatności tej firmy. Nie jest to przetwarzanie na Twoim Macu, a opcja „Zachowuj logi na tym Macu” wyklucza te narzędzia. Narzędzie jest uruchamiane z wyłączonymi narzędziami. Codex wysyła też Twoje instrukcje globalne (AGENTS.md), jeśli je masz.</li>
+<li><strong>Kopiuj prompt (opcjonalnie)</strong>: dla logu, do którego nie pasuje żaden format, „Kopiuj prompt” umieszcza w schowku instrukcje i do 5 przykładowych wierszy logu; „Kopiuj prośbę o poprawkę” umieszcza tam wzorzec, który nie zadziałał, i wiersze, których nie czyta. Aplikacja niczego nie wysyła. To, co dzieje się po wklejeniu, zależy od Ciebie i usługi, do której wklejasz, więc najpierw sprawdź wiersze.</li>
+<li><strong>Zachowuj logi na tym Macu</strong>: z tą opcją pytane są tylko modele lokalne i żadna usługa w chmurze nie dostaje tekstu logów, nawet gdy zawiodą. Każda odpowiedź informuje, gdzie została przetworzona.</li>
+<li><strong>Klucze API</strong>: klucze API usług AI są bezpiecznie przechowywane w lokalnym pęku kluczy.</li>
+<li><strong>Kontrola użytkownika</strong>: funkcje AI są opcjonalne i wymagają Twojego wyraźnego działania.</li>
+</ul>
+<h3>Serwer MCP (opcjonalny, domyślnie wyłączony)</h3>
+<ul>
+<li><strong>Co to jest</strong>: w Ustawienia &gt; Serwer MCP możesz pozwolić klientowi MCP na Twoim Macu, takiemu jak Claude Code lub Codex CLI, czytać logi z wybranych folderów. Nic nie jest czytane, dopóki go nie włączysz i nie dodasz folderu.</li>
+<li><strong>Co opuszcza aplikację</strong>: tekst logów, nazwy plików oraz zachowane filtry i wyróżnienia trafiają do połączonego programu, gdy o nie poprosi. Program ten zwykle przekazuje je dalej swojej usłudze AI (na przykład Anthropic lub OpenAI) na własnych warunkach i zgodnie z własną polityką prywatności. „Zachowuj logi na tym Macu” i zgody AI go nie dotyczą. Logi mogą zawierać dane osobowe lub sekrety.</li>
+<li><strong>Jak się łączy</strong>: program uruchamia aplikację bez okna lub łączy się tylko na Twoim Macu (127.0.0.1) z tokenem dostępu przechowywanym w pęku kluczy. Może zmieniać formaty oraz filtry i wyróżnienia profilu i zapisywać pliki wyników w wybranych folderach; nie może odczytać Twoich kluczy AI ani niczego kupić. „Wyzeruj wszystkie ustawienia” usuwa jego foldery i token. Może też przechowywać w pamięci aplikacji tekst logu przesłany przez program, dopóki program go nie usunie lub nie użyjesz „Wyzeruj wszystkie ustawienia”.</li>
+</ul>
+<h3>Zakupy</h3>
+<ul>
+<li>Pełną wersję kupuje się w App Store. Płatność obsługuje Apple; twórca nie otrzymuje danych płatniczych. Aplikacja pyta StoreKit o cenę i o to, czy zakup należy do Ciebie.</li>
+</ul>
+<h3>Korzystanie z sieci</h3>
+<ul>
+<li><strong>Usługi AI</strong>: tekst logów jest wysyłany do usługi AI tylko wtedy, gdy sam korzystasz z analizy AI, lub przez połączonego przez Ciebie klienta MCP (patrz wyżej). Otwarcie ustawień AI pyta Twojego Maca, czy działa Ollama lub LM Studio.</li>
+<li><strong>Wyjście programów</strong>: to, co przekierujesz do aplikacji z Terminala, jest zapisywane jako pliki na Twoim Macu, w pamięci aplikacji. Tydzień po ostatnim wierszu są usuwane przy następnym uruchomieniu aplikacji; „Wyzeruj wszystkie ustawienia” usuwa je od razu.</li>
+<li><strong>Bez analityki</strong>: nie zbieramy statystyk użycia ani telemetrii.</li>
+<li><strong>Bez automatycznych uaktualnień</strong>: aplikacja sama nie sprawdza uaktualnień i nie wysyła danych na nasze serwery.</li>
+</ul>
+<h2>Przechowywanie danych</h2>
+<h3>Pamięć lokalna</h3>
+<ul>
+<li>Wszystkie dane aplikacji są przechowywane lokalnie na Twoim Macu</li>
+<li>Pliki logów zostają na Twoim Macu, a aplikacja ich nie przesyła; tekst logów opuszcza Maca tylko tak, jak opisano w częściach Funkcje AI i Serwer MCP</li>
+<li>Preferencje są przechowywane w standardowych miejscach macOS</li>
+</ul>
+<h3>Usługi innych firm</h3>
+<p>Podczas korzystania z funkcji AI dane mogą przetwarzać:</p>
+<ul>
+<li>Groq, Cerebras, Mistral, OpenRouter (jeśli skonfigurowane)</li>
+<li>OpenAI (jeśli skonfigurowane)</li>
+<li>Anthropic (jeśli skonfigurowane)</li>
+<li>Google Gemini (jeśli skonfigurowane)</li>
+<li>Inni dostawcy AI, których skonfigurujesz</li>
+</ul>
+<p>Jeśli zdecydujesz się korzystać z funkcji AI, zapoznaj się z politykami prywatności tych usług.</p>
+<h2>Bezpieczeństwo danych</h2>
+<ul>
+<li><strong>Piaskownica</strong>: dla większego bezpieczeństwa LogParserAI działa w piaskownicy macOS</li>
+<li><strong>Dostęp do plików</strong>: aplikacja ma dostęp tylko do plików, które sam otworzysz, i do folderów dodanych dla klientów MCP</li>
+<li><strong>Pęk kluczy</strong>: poufne dane, takie jak klucze API, są przechowywane w bezpiecznym pęku kluczy macOS</li>
+<li><strong>Bez przesyłania danych</strong>: Twoje pliki logów nigdy nie są przesyłane bez Twojego wyraźnego działania</li>
+</ul>
+<h2>Twoje prawa</h2>
+<ul>
+<li><strong>Kontrola nad danymi</strong>: w pełni kontrolujesz swoje dane</li>
+<li><strong>Rezygnacja z AI</strong>: funkcje AI są całkowicie opcjonalne</li>
+<li><strong>Usuwanie danych</strong>: „Wyzeruj wszystkie ustawienia” w menu Ustawienia usuwa ustawienia aplikacji i Twoje klucze API; „Usuń klucz…” w ustawieniach AI usuwa klucz jednej usługi. Usunięcie aplikacji nie usuwa kluczy z pęku kluczy: usuń je wcześniej. Twórca nie ma żadnych Twoich danych; to, co wysłano do usługi AI, jest przechowywane i usuwane zgodnie z polityką tej usługi.</li>
+<li><strong>Kontrola dostępu</strong>: to Ty decydujesz, do jakich plików i folderów aplikacja ma dostęp</li>
+</ul>
+<h2>Usługi innych firm</h2>
+<p>Jeśli korzystasz z analizy AI, Twoje dane mogą przetwarzać zewnętrzni dostawcy usług AI. Zalecamy zapoznanie się z ich politykami prywatności:</p>
+<ul>
+<li><a href="https://openai.com/privacy/">Polityka prywatności OpenAI</a></li>
+<li><a href="https://www.anthropic.com/privacy">Polityka prywatności Anthropic</a></li>
+<li><a href="https://policies.google.com/privacy">Polityka prywatności Google</a></li>
+<li><a href="https://groq.com/privacy-policy">Polityka prywatności Groq</a></li>
+<li><a href="https://www.cerebras.ai/privacy-policy">Polityka prywatności Cerebras</a></li>
+<li><a href="https://legal.mistral.ai/terms/privacy-policy">Polityka prywatności Mistral</a></li>
+<li><a href="https://openrouter.ai/privacy">Polityka prywatności OpenRouter</a></li>
+</ul>
+<h2>Zmiany w polityce</h2>
+<p>Możemy od czasu do czasu aktualizować tę politykę prywatności. Wszelkie zmiany znajdą odzwierciedlenie w aplikacji.</p>
+<h2>Kontakt</h2>
+<p>W razie pytań dotyczących tej polityki prywatności skontaktuj się z nami:</p>
+<ul>
+<li>E-mail: <a href="mailto:dlubinskii@gmail.com">dlubinskii@gmail.com</a></li>
+</ul>
+<p><em>Niniejsza polityka prywatności obowiązuje od podanej wyżej daty i dotyczy wszystkich użytkowników LogParserAI.</em></p>
+</body>
+</html>

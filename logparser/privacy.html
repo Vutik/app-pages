@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,9 +12,9 @@ nav { font-size: .9rem; }
 </style>
 </head>
 <body>
-<nav><strong>English</strong> · <a href="zh-Hans/privacy.html">简体中文</a> · <a href="es/privacy.html">Español</a> · <a href="de/privacy.html">Deutsch</a> · <a href="ja/privacy.html">日本語</a></nav>
+<nav><strong>English</strong> · <a href="zh-Hans/privacy.html">简体中文</a> · <a href="zh-Hant/privacy.html">繁體中文</a> · <a href="ja/privacy.html">日本語</a> · <a href="ko/privacy.html">한국어</a> · <a href="de/privacy.html">Deutsch</a> · <a href="fr/privacy.html">Français</a> · <a href="es/privacy.html">Español</a> · <a href="pt-BR/privacy.html">Português (Brasil)</a> · <a href="it/privacy.html">Italiano</a> · <a href="ru/privacy.html">Русский</a> · <a href="tr/privacy.html">Türkçe</a> · <a href="pl/privacy.html">Polski</a> · <a href="nl/privacy.html">Nederlands</a> · <a href="id/privacy.html">Bahasa Indonesia</a> · <a href="vi/privacy.html">Tiếng Việt</a> · <a href="th/privacy.html">ไทย</a> · <a href="ar/privacy.html">العربية</a> · <a href="hi/privacy.html">हिन्दी</a> · <a href="uk/privacy.html">Українська</a></nav>
 <h1>LogParserAI Privacy Policy</h1>
-<p><strong>Last Updated: December 24, 2026</strong></p>
+<p><strong>Last Updated: December 28, 2026</strong></p>
 <h2>Overview</h2>
 <p>LogParserAI is a macOS application designed to help developers and system administrators analyze log files using advanced parsing capabilities and AI-powered analysis. We are committed to protecting your privacy and being transparent about how our application works.</p>
 <h2>Data Collection and Usage</h2>
@@ -29,9 +29,17 @@ nav { font-size: .9rem; }
 <li><strong>AI Analysis</strong>: When you use AI-powered log analysis, log records and your question are sent from your Mac to an AI service you connected (Groq, Google Gemini, Cerebras, Mistral, OpenRouter, OpenAI, Anthropic or your own server), only after you allow it for that service. You can connect several: when one is at its limit or fails, the same request goes to the next one you allowed. You can withdraw a permission in AI Settings.</li>
 <li><strong>What is sent</strong>: the records you selected. If nothing is selected, “Ask AI” takes up to the latest 1,000 records of the shown page; the window then shows how many records there are and which service gets them, or that they stay on your Mac, and nothing is sent until you click a button there. Only part of the text is sent if it is too large for the service. “Suggest Regex” sends only a few sample lines.</li>
 <li><strong>Models on Your Mac</strong>: Apple's on-device model (where available), Ollama and LM Studio need no key; the app sends the text only to your own Mac. Ollama's cloud models are left out. With LM Link switched on, LM Studio may run a model on another of your devices, and the app cannot see that; the same is true of a server or tunnel you set up to forward requests. An "Other (OpenAI-compatible)" address is treated like a cloud service even when it points to your Mac.</li>
+<li><strong>Claude Code and Codex CLI (optional)</strong>: If you installed one of these command-line tools and the app's helper script, you can add it as a service; it is off until you do and allow it. The app hands the same text to the script on your Mac, and the tool sends it to Anthropic (Claude Code) or OpenAI (Codex), under the account the tool is signed in to and that company's terms and privacy policy. This is not processing on your Mac, and “Keep logs on this Mac” leaves these tools out. The tool is started with its tools switched off. Codex also sends your own global instructions (AGENTS.md), if you have them.</li>
+<li><strong>Copy Prompt (optional)</strong>: for a log that no format fits, “Copy Prompt” puts instructions and up to 5 sample lines of the log on your clipboard; “Copy Fix Request” puts the pattern that did not work and lines it does not read there. The app sends nothing. What happens after you paste is between you and the service you paste into, so check the lines first.</li>
 <li><strong>Keep Logs on This Mac</strong>: With this option only those models are asked and no cloud service receives log text, not even when they fail. Every answer says where it was processed.</li>
 <li><strong>API Keys</strong>: AI service API keys are stored securely in your local keychain.</li>
 <li><strong>User Control</strong>: AI features are optional and require explicit user action to activate.</li>
+</ul>
+<h3>MCP Server (optional, off by default)</h3>
+<ul>
+<li><strong>What it is</strong>: in Settings &gt; MCP Server you can let an MCP client on your Mac, such as Claude Code or Codex CLI, read the logs of folders you choose. Nothing is read until you turn it on and add a folder.</li>
+<li><strong>What leaves the app</strong>: log text, file names and your saved filters and highlights go to the connected program when it asks for them. That program usually sends them on to its AI service (for example Anthropic or OpenAI) under its own terms and privacy policy. “Keep logs on this Mac” and the AI permissions do not apply to it. Logs can contain personal data or secrets.</li>
+<li><strong>How it connects</strong>: the program either starts the app without a window, or connects on your own Mac only (127.0.0.1) with an access token kept in the Keychain. It can change the formats and the profile’s filters and highlights, and write result files into the chosen folders; it cannot read your AI keys or buy anything. “Reset All Settings” removes its folders and token. It can also keep log text the program sends it, in the app’s own storage, until the program deletes it or you use “Reset All Settings”.</li>
 </ul>
 <h3>Purchases</h3>
 <ul>
@@ -39,7 +47,8 @@ nav { font-size: .9rem; }
 </ul>
 <h3>Network Usage</h3>
 <ul>
-<li><strong>AI Services</strong>: Log text is sent only when you actively use AI analysis features. Opening AI Settings or the wizard's AI step asks your own Mac whether Ollama or LM Studio is running.</li>
+<li><strong>AI Services</strong>: Log text is sent to an AI service only when you actively use AI analysis features, or by an MCP client you connected (see above). Opening AI Settings asks your own Mac whether Ollama or LM Studio is running.</li>
+<li><strong>Program output</strong>: what you pipe into the app from Terminal is saved as files on your Mac, in the app’s own storage. A week after the last line it is removed when the app next starts; “Reset All Settings” removes it at once.</li>
 <li><strong>No Analytics</strong>: We do not collect usage analytics or telemetry data.</li>
 <li><strong>No Automatic Updates</strong>: The application does not automatically check for updates or send data to our servers.</li>
 </ul>
@@ -47,12 +56,13 @@ nav { font-size: .9rem; }
 <h3>Local Storage</h3>
 <ul>
 <li>All application data is stored locally on your Mac</li>
-<li>Log files remain on your system and are not uploaded anywhere</li>
+<li>Log files stay on your Mac and the app does not upload them; log text leaves your Mac only as described under AI Features and MCP Server</li>
 <li>User preferences are stored in standard macOS locations</li>
 </ul>
 <h3>Third-Party Services</h3>
 <p>When using AI features, data may be processed by:</p>
 <ul>
+<li>Groq, Cerebras, Mistral, OpenRouter (if configured)</li>
 <li>OpenAI (if configured)</li>
 <li>Anthropic (if configured)</li>
 <li>Google Gemini (if configured)</li>
@@ -62,7 +72,7 @@ nav { font-size: .9rem; }
 <h2>Data Security</h2>
 <ul>
 <li><strong>Sandboxing</strong>: LogParserAI runs in a macOS sandbox for enhanced security</li>
-<li><strong>File Access</strong>: The application only accesses files you explicitly open</li>
+<li><strong>File Access</strong>: The application only accesses files you explicitly open and the folders you add for MCP clients</li>
 <li><strong>Keychain</strong>: Sensitive data like API keys are stored in the secure macOS Keychain</li>
 <li><strong>No Data Transmission</strong>: Your log files are never transmitted without your explicit action</li>
 </ul>
@@ -79,6 +89,10 @@ nav { font-size: .9rem; }
 <li><a href="https://openai.com/privacy/">OpenAI Privacy Policy</a></li>
 <li><a href="https://www.anthropic.com/privacy">Anthropic Privacy Policy</a></li>
 <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+<li><a href="https://groq.com/privacy-policy">Groq Privacy Policy</a></li>
+<li><a href="https://www.cerebras.ai/privacy-policy">Cerebras Privacy Policy</a></li>
+<li><a href="https://legal.mistral.ai/terms/privacy-policy">Mistral Privacy Policy</a></li>
+<li><a href="https://openrouter.ai/privacy">OpenRouter Privacy Policy</a></li>
 </ul>
 <h2>Changes to This Policy</h2>
 <p>We may update this privacy policy from time to time. Any changes will be reflected in the application.</p>

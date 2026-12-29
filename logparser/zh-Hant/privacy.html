@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LogParserAI 隱私權政策</title>
+<style>
+:root { color-scheme: light dark; }
+body { font: 16px/1.55 -apple-system, BlinkMacSystemFont, sans-serif; max-width: 42rem; margin: 0 auto; padding: 1.5rem; }
+h1 { font-size: 1.6rem; } h2 { font-size: 1.2rem; margin-top: 2rem; } h3 { font-size: 1rem; }
+nav { font-size: .9rem; }
+</style>
+</head>
+<body>
+<nav><a href="../privacy.html">English</a> · <a href="../zh-Hans/privacy.html">简体中文</a> · <strong>繁體中文</strong> · <a href="../ja/privacy.html">日本語</a> · <a href="../ko/privacy.html">한국어</a> · <a href="../de/privacy.html">Deutsch</a> · <a href="../fr/privacy.html">Français</a> · <a href="../es/privacy.html">Español</a> · <a href="../pt-BR/privacy.html">Português (Brasil)</a> · <a href="../it/privacy.html">Italiano</a> · <a href="../ru/privacy.html">Русский</a> · <a href="../tr/privacy.html">Türkçe</a> · <a href="../pl/privacy.html">Polski</a> · <a href="../nl/privacy.html">Nederlands</a> · <a href="../id/privacy.html">Bahasa Indonesia</a> · <a href="../vi/privacy.html">Tiếng Việt</a> · <a href="../th/privacy.html">ไทย</a> · <a href="../ar/privacy.html">العربية</a> · <a href="../hi/privacy.html">हिन्दी</a> · <a href="../uk/privacy.html">Українська</a></nav>
+<h1>LogParserAI 隱私權政策</h1>
+<p><strong>最後更新：2026 年 12 月 28 日</strong></p>
+<h2>概覽</h2>
+<p>LogParserAI 是一款 macOS 應用程式，透過進階剖析功能和 AI 分析，協助開發者和系統管理員分析記錄檔。我們致力保護你的隱私，並清楚說明本應用程式的運作方式。</p>
+<h2>資料收集與使用</h2>
+<h3>本機資料處理</h3>
+<ul>
+<li><strong>記錄檔</strong>：LogParserAI 在你的 Mac 上本機處理記錄檔。你的記錄檔不會傳送到我們的伺服器。</li>
+<li><strong>應用程式設定</strong>：使用者偏好設定透過 macOS UserDefaults 儲存在本機。</li>
+<li><strong>最近使用的檔案</strong>：為方便使用，應用程式在本機保存最近打開的檔案清單。</li>
+</ul>
+<h3>AI 功能</h3>
+<ul>
+<li><strong>AI 分析</strong>：使用 AI 記錄分析時，記錄項目和你的問題會從你的 Mac 傳送到你已連接的 AI 服務（Groq、Google Gemini、Cerebras、Mistral、OpenRouter、OpenAI、Anthropic 或你自己的伺服器），且僅在你允許該服務之後。你可以連接多個服務：當其中一個達到上限或失敗時，相同的要求會傳給下一個你已允許的服務。你可以在 AI 設定中撤銷許可。</li>
+<li><strong>傳送的內容</strong>：你選取的項目。若未選取任何項目，「詢問 AI」最多取用目前頁面最新的 1,000 個項目；視窗接著會顯示有多少項目、由哪個服務接收（或內容保留在你的 Mac 上），在你按下該處的按鈕之前不會傳送任何內容。若文字對服務而言太大，只會傳送部分內容。「建議正規表示式」只傳送幾行範例。</li>
+<li><strong>Mac 上的模型</strong>：Apple 裝置端模型（若可用）、Ollama 和 LM Studio 不需要金鑰；應用程式只將文字傳送到你自己的 Mac。不包含 Ollama 的雲端模型。開啟 LM Link 後，LM Studio 可能在你的其他裝置上執行模型，而應用程式無法察覺；你自行架設用來轉送要求的伺服器或通道也是如此。「其他（相容 OpenAI）」位址即使指向你的 Mac，也視為雲端服務。</li>
+<li><strong>Claude Code 和 Codex CLI（選用）</strong>：若你安裝了其中一種指令列工具和本應用程式的輔助工序指令，可以將它加入為服務；在你加入並允許之前，它處於關閉狀態。應用程式將相同的文字交給你 Mac 上的工序指令，由該工具以其登入的帳號傳送給 Anthropic（Claude Code）或 OpenAI（Codex），並適用該公司的條款和隱私權政策。這不是在你的 Mac 上處理，開啟「將記錄保留在此 Mac 上」時不會使用這些工具。工具啟動時其工具功能為關閉。若你設定了全域指示（AGENTS.md），Codex 也會一併傳送。</li>
+<li><strong>拷貝提示詞（選用）</strong>：當沒有任何格式符合某個記錄時，「拷貝提示詞」會將指示和最多 5 行記錄範例放到剪貼板；「拷貝修正要求」則放入未奏效的樣式以及它讀不到的行。應用程式不會傳送任何內容。貼上之後的處理由你和你貼上的服務決定，因此請先檢查這些行。</li>
+<li><strong>將記錄保留在此 Mac 上</strong>：開啟此選項後，只會詢問本機模型，雲端服務不會收到任何記錄文字，即使本機模型失敗也一樣。每個回答都會註明在哪裡處理。</li>
+<li><strong>API 金鑰</strong>：AI 服務的 API 金鑰安全地儲存在本機鑰匙圈中。</li>
+<li><strong>使用者控制</strong>：AI 功能為選用，需由使用者明確操作才會啟用。</li>
+</ul>
+<h3>MCP 伺服器（選用，預設關閉）</h3>
+<ul>
+<li><strong>用途</strong>：在「設定」&gt;「MCP 伺服器」中，你可以讓 Mac 上的 MCP 用戶端（例如 Claude Code 或 Codex CLI）讀取你所選檔案夾中的記錄。在你開啟並加入檔案夾之前，不會讀取任何內容。</li>
+<li><strong>離開應用程式的內容</strong>：所連接的程式要求時，記錄文字、檔案名稱以及你儲存的篩選器和標示會傳給它。該程式通常會依其條款和隱私權政策將內容傳給其 AI 服務（例如 Anthropic 或 OpenAI）。「將記錄保留在此 Mac 上」和 AI 許可不適用於它。記錄可能含有個人資料或機密。</li>
+<li><strong>連接方式</strong>：該程式會啟動不顯示視窗的應用程式，或僅在你的 Mac 本機（127.0.0.1）上使用儲存在鑰匙圈中的存取權杖連接。它可以更改格式以及描述檔的篩選器和標示，並將結果檔案寫入所選檔案夾；它無法讀取你的 AI 金鑰，也無法購買任何項目。「重置所有設定」會移除它的檔案夾和權杖。它也可以將程式傳來的記錄文字保存在應用程式自己的儲存空間中，直到該程式刪除或你使用「重置所有設定」為止。</li>
+</ul>
+<h3>購買</h3>
+<ul>
+<li>完整版透過 App Store 購買。付款由 Apple 處理；開發者不會收到任何付款詳細資料。應用程式向 StoreKit 查詢價格以及你是否已購買。</li>
+</ul>
+<h3>網路使用</h3>
+<ul>
+<li><strong>AI 服務</strong>：只有在你主動使用 AI 分析功能時，或透過你所連接的 MCP 用戶端（見上文），記錄文字才會傳送給 AI 服務。打開 AI 設定時，應用程式會向你自己的 Mac 查詢 Ollama 或 LM Studio 是否正在執行。</li>
+<li><strong>程式輸出</strong>：你從終端機透過管線傳入應用程式的內容，會以檔案形式儲存在你 Mac 上應用程式自己的儲存空間中。最後一行寫入滿一週後，會在應用程式下次啟動時移除；「重置所有設定」會立即移除。</li>
+<li><strong>不做分析統計</strong>：我們不收集使用情形分析或遙測資料。</li>
+<li><strong>不自動更新</strong>：應用程式不會自動檢查更新，也不會向我們的伺服器傳送資料。</li>
+</ul>
+<h2>資料儲存</h2>
+<h3>本機儲存</h3>
+<ul>
+<li>所有應用程式資料都儲存在你的 Mac 本機</li>
+<li>記錄檔保留在你的 Mac 上，應用程式不會上傳它們；記錄文字只會依「AI 功能」和「MCP 伺服器」所述的方式離開你的 Mac</li>
+<li>使用者偏好設定儲存在 macOS 的標準位置</li>
+</ul>
+<h3>第三方服務</h3>
+<p>使用 AI 功能時，資料可能由下列各方處理：</p>
+<ul>
+<li>Groq、Cerebras、Mistral、OpenRouter（若已設定）</li>
+<li>OpenAI（若已設定）</li>
+<li>Anthropic（若已設定）</li>
+<li>Google Gemini（若已設定）</li>
+<li>你設定的其他 AI 供應商</li>
+</ul>
+<p>若你選擇使用 AI 功能，請查閱這些服務的隱私權政策。</p>
+<h2>資料安全</h2>
+<ul>
+<li><strong>沙箱</strong>：LogParserAI 在 macOS 沙箱中執行，以加強安全性</li>
+<li><strong>檔案取用</strong>：應用程式只會取用你明確打開的檔案，以及你為 MCP 用戶端加入的檔案夾</li>
+<li><strong>鑰匙圈</strong>：API 金鑰等敏感資料儲存在安全的 macOS 鑰匙圈中</li>
+<li><strong>不擅自傳輸資料</strong>：未經你明確操作，你的記錄檔絕不會被傳輸</li>
+</ul>
+<h2>使用者權利</h2>
+<ul>
+<li><strong>資料控制</strong>：你可完全控制自己的資料</li>
+<li><strong>AI 停用</strong>：AI 功能完全為選用</li>
+<li><strong>資料刪除</strong>：「設定」選單中的「重置所有設定」會移除應用程式設定和你的 API 金鑰；AI 設定中的「移除金鑰…」移除單一服務的金鑰。刪除應用程式不會從鑰匙圈移除金鑰：請先移除金鑰。開發者不持有你的任何資料；你傳送給 AI 服務的內容，依該服務的政策保存和刪除。</li>
+<li><strong>取用控制</strong>：你可控制應用程式能取用哪些檔案和檔案夾</li>
+</ul>
+<h2>第三方服務</h2>
+<p>若你選擇使用 AI 分析功能，你的資料可能由第三方 AI 服務供應商處理。建議你查閱其隱私權政策：</p>
+<ul>
+<li><a href="https://openai.com/privacy/">OpenAI 隱私權政策</a></li>
+<li><a href="https://www.anthropic.com/privacy">Anthropic 隱私權政策</a></li>
+<li><a href="https://policies.google.com/privacy">Google 隱私權政策</a></li>
+<li><a href="https://groq.com/privacy-policy">Groq 隱私權政策</a></li>
+<li><a href="https://www.cerebras.ai/privacy-policy">Cerebras 隱私權政策</a></li>
+<li><a href="https://legal.mistral.ai/terms/privacy-policy">Mistral 隱私權政策</a></li>
+<li><a href="https://openrouter.ai/privacy">OpenRouter 隱私權政策</a></li>
+</ul>
+<h2>政策變更</h2>
+<p>我們可能不時更新本隱私權政策。任何變更都會反映在應用程式中。</p>
+<h2>聯絡資訊</h2>
+<p>如果你對本隱私權政策有任何疑問，請與我們聯絡：</p>
+<ul>
+<li>電子郵件：<a href="mailto:dlubinskii@gmail.com">dlubinskii@gmail.com</a></li>
+</ul>
+<p><em>本隱私權政策自上述日期起生效，適用於 LogParserAI 的所有使用者。</em></p>
+</body>
+</html>

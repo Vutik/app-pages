@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,9 +12,9 @@ nav { font-size: .9rem; }
 </style>
 </head>
 <body>
-<nav><a href="../privacy.html">English</a> · <a href="../zh-Hans/privacy.html">简体中文</a> · <a href="../es/privacy.html">Español</a> · <a href="../de/privacy.html">Deutsch</a> · <strong>日本語</strong></nav>
+<nav><a href="../privacy.html">English</a> · <a href="../zh-Hans/privacy.html">简体中文</a> · <a href="../zh-Hant/privacy.html">繁體中文</a> · <strong>日本語</strong> · <a href="../ko/privacy.html">한국어</a> · <a href="../de/privacy.html">Deutsch</a> · <a href="../fr/privacy.html">Français</a> · <a href="../es/privacy.html">Español</a> · <a href="../pt-BR/privacy.html">Português (Brasil)</a> · <a href="../it/privacy.html">Italiano</a> · <a href="../ru/privacy.html">Русский</a> · <a href="../tr/privacy.html">Türkçe</a> · <a href="../pl/privacy.html">Polski</a> · <a href="../nl/privacy.html">Nederlands</a> · <a href="../id/privacy.html">Bahasa Indonesia</a> · <a href="../vi/privacy.html">Tiếng Việt</a> · <a href="../th/privacy.html">ไทย</a> · <a href="../ar/privacy.html">العربية</a> · <a href="../hi/privacy.html">हिन्दी</a> · <a href="../uk/privacy.html">Українська</a></nav>
 <h1>LogParserAI プライバシーポリシー</h1>
-<p><strong>最終更新日：2026年12月24日</strong></p>
+<p><strong>最終更新日：2026年12月28日</strong></p>
 <h2>概要</h2>
 <p>LogParserAIは、高度な解析機能とAI分析でログファイルを調べる、開発者とシステム管理者向けのmacOSアプリです。お客様のプライバシーを守り、アプリの動作を明確にお伝えします。</p>
 <h2>データの収集と利用</h2>
@@ -29,9 +29,17 @@ nav { font-size: .9rem; }
 <li><strong>AI分析</strong>：AIによるログ分析を使うと、ログのレコードと質問が、お使いのMacから接続済みのAIサービス（Groq、Google Gemini、Cerebras、Mistral、OpenRouter、OpenAI、Anthropic、またはご自身のサーバ）へ送信されます。送信は、そのサービスに対して許可した後にのみ行われます。複数のサービスを接続でき、あるサービスが上限に達したか失敗した場合は、許可済みの次のサービスに同じリクエストが送られます。許可はAI設定で取り消せます。</li>
 <li><strong>送信される内容</strong>：選択したレコードです。何も選択していない場合、「AIに質問」は表示中のページの最新レコードを最大1,000件使います。このときウインドウには、レコード数と送信先のサービス（またはMacから出ないこと）が表示され、そのウインドウのボタンをクリックするまで何も送信されません。サービスに対してテキストが大きすぎる場合は、一部のみを送信します。「正規表現を提案」はサンプル行を数行だけ送ります。</li>
 <li><strong>Mac上のモデル</strong>：Appleのオンデバイスモデル（利用可能な場合）、Ollama、LM Studioはキー不要で、テキストはお使いのMacにのみ送られます。Ollamaのクラウドモデルは使いません。LM Linkがオンの場合、LM Studioが別のデバイスでモデルを実行することがあり、アプリはそれを判別できません。転送用に設定したサーバやトンネルも同様です。「その他（OpenAI互換）」のアドレスは、このMacを指していてもクラウドサービスとして扱います。</li>
+<li><strong>Claude CodeとCodex CLI（任意）</strong>：これらのコマンドラインツールのいずれかとアプリの補助スクリプトをインストールしている場合、サービスとして追加できます。追加して許可するまではオフです。アプリは同じテキストをお使いのMac上のスクリプトに渡し、ツールがサインインしているアカウントでAnthropic（Claude Code）またはOpenAI（Codex）に送信します。それぞれの会社の利用規約とプライバシーポリシーが適用されます。これはMac上での処理ではなく、「ログをこのMacに留める」がオンのときはこれらのツールは使いません。ツールは操作機能を無効にして起動します。グローバル指示（AGENTS.md）を設定している場合、Codexはそれも送信します。</li>
+<li><strong>プロンプトをコピー（任意）</strong>：ログに合うフォーマットがない場合、「プロンプトをコピー」は指示文とログのサンプル行（最大5行）をクリップボードに入れます。「修正依頼をコピー」は、うまくいかなかったパターンと読み取れない行を入れます。アプリは何も送信しません。貼り付けた後の扱いは、お客様と貼り付け先のサービスとの間のことです。事前に行の内容をご確認ください。</li>
 <li><strong>ログをこのMacに留める</strong>：このオプションでは上記のモデルだけに問い合わせ、失敗した場合でもクラウドサービスはログのテキストを受け取りません。各回答には処理された場所が示されます。</li>
 <li><strong>APIキー</strong>：AIサービスのAPIキーは、ローカルのキーチェーンに安全に保存されます。</li>
 <li><strong>ユーザによる管理</strong>：AI機能は任意で、明示的な操作をしたときだけ有効になります。</li>
+</ul>
+<h3>MCPサーバ（任意、初期状態はオフ）</h3>
+<ul>
+<li><strong>概要</strong>：「設定」&gt;「MCPサーバ」で、Claude CodeやCodex CLIなどMac上のMCPクライアントに、選んだフォルダのログの読み取りを許可できます。オンにしてフォルダを追加するまで、何も読み取られません。</li>
+<li><strong>Appの外に出るもの</strong>：接続したプログラムが要求すると、ログのテキスト、ファイル名、保存したフィルタとハイライトが渡されます。通常、そのプログラムは自身の利用規約とプライバシーポリシーに基づいて、それらをAIサービス（AnthropicやOpenAIなど）に送ります。「ログをこのMacに留める」設定とAIの許可はこれには適用されません。ログには個人データや機密情報が含まれることがあります。</li>
+<li><strong>接続方法</strong>：プログラムはAppをウインドウなしで起動するか、キーチェーンに保存されたアクセストークンを使ってお使いのMac内（127.0.0.1）でのみ接続します。フォーマットとプロファイルのフィルタ・ハイライトを変更し、選んだフォルダに結果ファイルを書き出せます。AIのキーを読んだり、何かを購入したりはできません。「すべての設定をリセット」でこれらのフォルダとトークンは削除されます。また、プログラムから送られたログのテキストをアプリの保存場所に保持することがあります。プログラムが削除するか、「すべての設定をリセット」を使うまで残ります。</li>
 </ul>
 <h3>購入</h3>
 <ul>
@@ -39,7 +47,8 @@ nav { font-size: .9rem; }
 </ul>
 <h3>ネットワークの利用</h3>
 <ul>
-<li><strong>AIサービス</strong>：ログのテキストは、AI分析を実際に使うときにのみ送信されます。AI設定またはウィザードのAI手順を開くと、OllamaやLM Studioが起動しているかをお使いのMacに確認します。</li>
+<li><strong>AIサービス</strong>：ログのテキストがAIサービスに送られるのは、AI分析を実際に使うとき、または接続したMCPクライアント（上記参照）を通じた場合だけです。AI設定を開くと、OllamaやLM Studioが起動しているかをお使いのMacに確認します。</li>
+<li><strong>プログラムの出力</strong>：ターミナルからアプリに送った内容は、お使いのMac上のアプリ専用の保存場所にファイルとして保存されます。最後の行から1週間たつと、次回のアプリ起動時に削除されます。「すべての設定をリセット」を使うとすぐに削除されます。</li>
 <li><strong>解析データなし</strong>：利用状況やテレメトリは収集しません。</li>
 <li><strong>自動アップデートなし</strong>：アプリが自らアップデートを確認したり、当社のサーバにデータを送ったりすることはありません。</li>
 </ul>
@@ -47,12 +56,13 @@ nav { font-size: .9rem; }
 <h3>ローカル保存</h3>
 <ul>
 <li>アプリのすべてのデータはお使いのMacに保存されます</li>
-<li>ログファイルはお使いのシステムに残り、どこにもアップロードされません</li>
+<li>ログファイルはお使いのMacに残り、アプリがアップロードすることはありません。ログのテキストがMacの外に出るのは、「AI機能」と「MCPサーバ」に記載した場合だけです</li>
 <li>設定はmacOSの標準の場所に保存されます</li>
 </ul>
 <h3>第三者サービス</h3>
 <p>AI機能を使う場合、データは次の事業者で処理されることがあります。</p>
 <ul>
+<li>その他のサービス：Groq、Cerebras、Mistral、OpenRouter（設定した場合）</li>
 <li>OpenAI（設定した場合）</li>
 <li>Anthropic（設定した場合）</li>
 <li>Google Gemini（設定した場合）</li>
@@ -62,7 +72,7 @@ nav { font-size: .9rem; }
 <h2>データの安全性</h2>
 <ul>
 <li><strong>サンドボックス</strong>：LogParserAIは安全性を高めるためmacOSのサンドボックス内で動作します</li>
-<li><strong>ファイルアクセス</strong>：アプリは、明示的に開いたファイルにのみアクセスします</li>
+<li><strong>ファイルアクセス</strong>：アプリは、明示的に開いたファイルと、MCPクライアント用に追加したフォルダにのみアクセスします</li>
 <li><strong>キーチェーン</strong>：APIキーなどの機密データは、安全なmacOSキーチェーンに保存されます</li>
 <li><strong>無断送信なし</strong>：明示的な操作なしにログファイルが送信されることはありません</li>
 </ul>
@@ -79,6 +89,10 @@ nav { font-size: .9rem; }
 <li><a href="https://openai.com/privacy/">OpenAIのプライバシーポリシー</a></li>
 <li><a href="https://www.anthropic.com/privacy">Anthropicのプライバシーポリシー</a></li>
 <li><a href="https://policies.google.com/privacy">Googleのプライバシーポリシー</a></li>
+<li><a href="https://groq.com/privacy-policy">Groqのプライバシーポリシー</a></li>
+<li><a href="https://www.cerebras.ai/privacy-policy">Cerebrasのプライバシーポリシー</a></li>
+<li><a href="https://legal.mistral.ai/terms/privacy-policy">Mistralのプライバシーポリシー</a></li>
+<li><a href="https://openrouter.ai/privacy">OpenRouterのプライバシーポリシー</a></li>
 </ul>
 <h2>本ポリシーの変更</h2>
 <p>本プライバシーポリシーは随時更新することがあります。変更はアプリに反映されます。</p>

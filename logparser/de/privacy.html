@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,9 +12,9 @@ nav { font-size: .9rem; }
 </style>
 </head>
 <body>
-<nav><a href="../privacy.html">English</a> · <a href="../zh-Hans/privacy.html">简体中文</a> · <a href="../es/privacy.html">Español</a> · <strong>Deutsch</strong> · <a href="../ja/privacy.html">日本語</a></nav>
+<nav><a href="../privacy.html">English</a> · <a href="../zh-Hans/privacy.html">简体中文</a> · <a href="../zh-Hant/privacy.html">繁體中文</a> · <a href="../ja/privacy.html">日本語</a> · <a href="../ko/privacy.html">한국어</a> · <strong>Deutsch</strong> · <a href="../fr/privacy.html">Français</a> · <a href="../es/privacy.html">Español</a> · <a href="../pt-BR/privacy.html">Português (Brasil)</a> · <a href="../it/privacy.html">Italiano</a> · <a href="../ru/privacy.html">Русский</a> · <a href="../tr/privacy.html">Türkçe</a> · <a href="../pl/privacy.html">Polski</a> · <a href="../nl/privacy.html">Nederlands</a> · <a href="../id/privacy.html">Bahasa Indonesia</a> · <a href="../vi/privacy.html">Tiếng Việt</a> · <a href="../th/privacy.html">ไทย</a> · <a href="../ar/privacy.html">العربية</a> · <a href="../hi/privacy.html">हिन्दी</a> · <a href="../uk/privacy.html">Українська</a></nav>
 <h1>Datenschutzerklärung von LogParserAI</h1>
-<p><strong>Stand: 24. Dezember 2026</strong></p>
+<p><strong>Stand: 28. Dezember 2026</strong></p>
 <h2>Überblick</h2>
 <p>LogParserAI ist eine macOS-App, mit der Entwickler und Systemadministratoren Logdateien analysieren, mit erweiterten Parsing-Funktionen und KI-gestützter Analyse. Wir schützen Ihre Privatsphäre und erklären offen, wie die App arbeitet.</p>
 <h2>Datenerhebung und -nutzung</h2>
@@ -29,9 +29,17 @@ nav { font-size: .9rem; }
 <li><strong>KI-Analyse</strong>: Wenn Sie die KI-gestützte Loganalyse nutzen, werden Logeinträge und Ihre Frage von Ihrem Mac an einen KI-Dienst gesendet, den Sie verbunden haben (Groq, Google Gemini, Cerebras, Mistral, OpenRouter, OpenAI, Anthropic oder Ihr eigener Server), und erst, nachdem Sie es für diesen Dienst erlaubt haben. Sie können mehrere verbinden: Ist einer an seinem Limit oder fällt aus, geht dieselbe Anfrage an den nächsten, den Sie erlaubt haben. Eine Erlaubnis können Sie in den KI-Einstellungen widerrufen.</li>
 <li><strong>Was gesendet wird</strong>: die ausgewählten Einträge. Ist nichts ausgewählt, nimmt „KI fragen“ höchstens die neuesten 1.000 Einträge der angezeigten Seite; das Fenster zeigt dann, wie viele Einträge es sind und welcher Dienst sie erhält oder dass sie auf Ihrem Mac bleiben, und es wird nichts gesendet, bevor Sie dort auf eine Taste klicken. Ist der Text für den Dienst zu groß, wird nur ein Teil gesendet. „Regex vorschlagen“ sendet nur einige Beispielzeilen.</li>
 <li><strong>Modelle auf Ihrem Mac</strong>: Das geräteinterne Modell von Apple (sofern verfügbar), Ollama und LM Studio brauchen keinen Schlüssel; die App sendet den Text nur an Ihren eigenen Mac. Cloud-Modelle von Ollama sind ausgenommen. Bei eingeschaltetem LM Link kann LM Studio ein Modell auf einem anderen Ihrer Geräte ausführen, und die App kann das nicht erkennen; dasselbe gilt für einen Server oder Tunnel, den Sie zur Weiterleitung eingerichtet haben. Eine Adresse vom Typ „Andere (OpenAI-kompatibel)“ wird wie ein Cloud-Dienst behandelt, auch wenn sie auf Ihren Mac zeigt.</li>
+<li><strong>Claude Code und Codex CLI (optional)</strong>: Wenn Sie eines dieser Kommandozeilenwerkzeuge und das Hilfsskript der App installiert haben, können Sie es als Dienst hinzufügen; bis Sie das tun und es erlauben, ist es aus. Die App übergibt denselben Text an das Skript auf Ihrem Mac, und das Werkzeug sendet ihn an Anthropic (Claude Code) oder OpenAI (Codex), unter dem Konto, mit dem es angemeldet ist, und nach den Bedingungen und der Datenschutzerklärung dieses Unternehmens. Das ist keine Verarbeitung auf Ihrem Mac, und „Logs auf diesem Mac behalten“ schließt diese Werkzeuge aus. Das Werkzeug wird mit abgeschalteten Werkzeugfunktionen gestartet. Codex sendet auch Ihre eigenen globalen Anweisungen (AGENTS.md) mit, falls vorhanden.</li>
+<li><strong>Prompt kopieren (optional)</strong>: Passt kein Format zu einem Log, legt „Prompt kopieren“ Anweisungen und bis zu 5 Beispielzeilen des Logs in die Zwischenablage; „Korrekturanfrage kopieren“ legt das Muster, das nicht funktioniert hat, und nicht gelesene Zeilen dort ab. Die App sendet nichts. Was nach dem Einsetzen geschieht, liegt bei Ihnen und dem Dienst, in den Sie es einsetzen – prüfen Sie die Zeilen vorher.</li>
 <li><strong>Logs auf diesem Mac behalten</strong>: Mit dieser Option werden nur diese Modelle gefragt, und kein Cloud-Dienst erhält Logtext, auch dann nicht, wenn sie ausfallen. Jede Antwort gibt an, wo sie verarbeitet wurde.</li>
 <li><strong>API-Schlüssel</strong>: Die API-Schlüssel der KI-Dienste werden sicher in Ihrem lokalen Schlüsselbund gespeichert.</li>
 <li><strong>Kontrolle</strong>: Die KI-Funktionen sind optional und werden nur durch eine ausdrückliche Aktion von Ihnen aktiv.</li>
+</ul>
+<h3>MCP-Server (optional, standardmäßig aus)</h3>
+<ul>
+<li><strong>Was er ist</strong>: Unter „Einstellungen“ &gt; „MCP-Server“ können Sie einem MCP-Client auf Ihrem Mac, etwa Claude Code oder Codex CLI, erlauben, die Logs von Ordnern zu lesen, die Sie wählen. Gelesen wird erst, wenn Sie ihn einschalten und einen Ordner hinzufügen.</li>
+<li><strong>Was die App verlässt</strong>: Logtext, Dateinamen und Ihre gesicherten Filter und Hervorhebungen gehen an das verbundene Programm, wenn es danach fragt. Dieses Programm sendet sie meist an seinen KI-Dienst weiter (zum Beispiel Anthropic oder OpenAI), nach dessen Bedingungen und Datenschutzerklärung. „Logs auf diesem Mac behalten“ und die KI-Erlaubnisse gelten dafür nicht. Logs können personenbezogene Daten oder Geheimnisse enthalten.</li>
+<li><strong>Wie es sich verbindet</strong>: Das Programm startet die App ohne Fenster oder verbindet sich nur auf Ihrem eigenen Mac (127.0.0.1) mit einem Zugriffstoken aus dem Schlüsselbund. Es kann Formate sowie Filter und Hervorhebungen des Profils ändern und Ergebnisdateien in die gewählten Ordner schreiben; Ihre KI-Schlüssel lesen oder etwas kaufen kann es nicht. „Alle Einstellungen zurücksetzen“ entfernt diese Ordner und das Token. Er kann außerdem Logtext, den das Programm ihm schickt, im Speicher der App aufbewahren, bis das Programm ihn löscht oder Sie „Alle Einstellungen zurücksetzen“ verwenden.</li>
 </ul>
 <h3>Käufe</h3>
 <ul>
@@ -39,7 +47,8 @@ nav { font-size: .9rem; }
 </ul>
 <h3>Netzwerknutzung</h3>
 <ul>
-<li><strong>KI-Dienste</strong>: Logtext wird nur gesendet, wenn Sie die KI-Analyse aktiv nutzen. Beim Öffnen der KI-Einstellungen oder des KI-Schritts im Assistenten fragt die App Ihren eigenen Mac, ob Ollama oder LM Studio läuft.</li>
+<li><strong>KI-Dienste</strong>: Logtext wird nur dann an einen KI-Dienst gesendet, wenn Sie die KI-Analyse aktiv nutzen, oder durch einen MCP-Client, den Sie verbunden haben (siehe oben). Beim Öffnen der KI-Einstellungen fragt die App Ihren eigenen Mac, ob Ollama oder LM Studio läuft.</li>
+<li><strong>Programmausgaben</strong>: Was Sie aus dem Terminal in die App leiten, wird als Dateien auf Ihrem Mac im Speicher der App abgelegt. Eine Woche nach der letzten Zeile wird es beim nächsten Start der App gelöscht; „Alle Einstellungen zurücksetzen“ löscht es sofort.</li>
 <li><strong>Keine Analysedaten</strong>: Wir erheben weder Nutzungsstatistiken noch Telemetrie.</li>
 <li><strong>Keine automatischen Updates</strong>: Die App sucht nicht selbst nach Updates und sendet keine Daten an unsere Server.</li>
 </ul>
@@ -47,12 +56,13 @@ nav { font-size: .9rem; }
 <h3>Lokaler Speicher</h3>
 <ul>
 <li>Alle Daten der App werden lokal auf Ihrem Mac gespeichert</li>
-<li>Logdateien bleiben auf Ihrem System und werden nirgendwohin hochgeladen</li>
+<li>Logdateien bleiben auf Ihrem Mac und die App lädt sie nicht hoch; Logtext verlässt Ihren Mac nur so, wie unter „KI-Funktionen“ und „MCP-Server“ beschrieben</li>
 <li>Einstellungen liegen an den üblichen Orten von macOS</li>
 </ul>
 <h3>Dienste Dritter</h3>
 <p>Bei Nutzung der KI-Funktionen können Daten verarbeitet werden von:</p>
 <ul>
+<li>Groq, Cerebras, Mistral, OpenRouter (falls eingerichtet)</li>
 <li>OpenAI (falls eingerichtet)</li>
 <li>Anthropic (falls eingerichtet)</li>
 <li>Google Gemini (falls eingerichtet)</li>
@@ -62,7 +72,7 @@ nav { font-size: .9rem; }
 <h2>Datensicherheit</h2>
 <ul>
 <li><strong>Sandbox</strong>: LogParserAI läuft zur zusätzlichen Sicherheit in einer macOS-Sandbox</li>
-<li><strong>Dateizugriff</strong>: Die App greift nur auf Dateien zu, die Sie ausdrücklich öffnen</li>
+<li><strong>Dateizugriff</strong>: Die App greift nur auf Dateien zu, die Sie ausdrücklich öffnen, und auf die Ordner, die Sie für MCP-Clients hinzufügen</li>
 <li><strong>Schlüsselbund</strong>: Vertrauliche Daten wie API-Schlüssel liegen im sicheren macOS-Schlüsselbund</li>
 <li><strong>Keine Übertragung</strong>: Ihre Logdateien werden nie ohne Ihre ausdrückliche Aktion übertragen</li>
 </ul>
@@ -79,6 +89,10 @@ nav { font-size: .9rem; }
 <li><a href="https://openai.com/privacy/">Datenschutzerklärung von OpenAI</a></li>
 <li><a href="https://www.anthropic.com/privacy">Datenschutzerklärung von Anthropic</a></li>
 <li><a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a></li>
+<li><a href="https://groq.com/privacy-policy">Datenschutzerklärung von Groq</a></li>
+<li><a href="https://www.cerebras.ai/privacy-policy">Datenschutzerklärung von Cerebras</a></li>
+<li><a href="https://legal.mistral.ai/terms/privacy-policy">Datenschutzerklärung von Mistral</a></li>
+<li><a href="https://openrouter.ai/privacy">Datenschutzerklärung von OpenRouter</a></li>
 </ul>
 <h2>Änderungen dieser Erklärung</h2>
 <p>Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren. Änderungen werden in der App wiedergegeben.</p>
